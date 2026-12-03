@@ -1,6 +1,5 @@
 import { TourPage } from "@/components/common/content-pages";
 import tours from "@/src/data/tours.json";
-import categories from "@/src/data/tour-categories.json";
 import { text, type Locale } from "@/lib/localization";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
@@ -34,7 +33,6 @@ export async function generateMetadata({
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { locale, slug } = await params;
   const tour = tours.find((x) => x.slug === slug);
-  const category = tour ? categories.find((c) => c.id === tour.categoryId) : null;
   const isId = locale === "id";
 
   return (
@@ -46,14 +44,6 @@ export default async function Page({ params }: { params: Promise<Params> }) {
             items={[
               { name: isId ? "Beranda" : "Home", url: `/${locale}` },
               { name: isId ? "Paket Tur" : "Tour Packages", url: `/${locale}/tours` },
-              ...(category
-                ? [
-                    {
-                      name: text(category.title, locale as Locale),
-                      url: `/${locale}/tours/${category.slug}`,
-                    },
-                  ]
-                : []),
               { name: text(tour.title, locale as Locale), url: `/${locale}/tour/${slug}` },
             ]}
           />

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "jimbaran-nusa-dua",
+    "destination": "Jimbaran / Nusa Dua",
+    "price": 300000,
+    "estimate": {
+      "en": "20 - 35 mins",
+      "id": "20 - 35 menit"
+    },
+    "tag": {
+      "en": "South Coast & Resorts",
+      "id": "Pantai Selatan & Resor"
+    },
+    "description": {
+      "en": "Smooth private transfer to Jimbaran Bay seafood coastline and Nusa Dua luxury resort enclaves.",
+      "id": "Antar-jemput privat yang nyaman menuju kawasan pantai Jimbaran dan area resor Nusa Dua."
+    }
+  },
+  {
+    "id": "seminyak",
+    "destination": "Seminyak",
+    "price": 350000,
+    "estimate": {
+      "en": "30 - 45 mins",
+      "id": "30 - 45 menit"
+    },
+    "tag": {
+      "en": "Beach Clubs & Dining",
+      "id": "Pantai & Kuliner"
+    },
+    "description": {
+      "en": "Direct door-to-door pickup straight to your Seminyak villa, boutique hotel, or beachfront resort.",
+      "id": "Penjemputan langsung ke vila, hotel butik, atau resor tepi pantai Anda di kawasan Seminyak."
+    }
+  },
+  {
+    "id": "canggu",
+    "destination": "Canggu",
+    "price": 400000,
+    "estimate": {
+      "en": "45 - 65 mins",
+      "id": "45 - 65 menit"
+    },
+    "tag": {
+      "en": "Surf & Cafes",
+      "id": "Surfing & Kafe"
+    },
+    "description": {
+      "en": "Comfortable air-conditioned ride to Berawa, Batu Bolong, Echo Beach, and Pererenan areas.",
+      "id": "Perjalanan ber-AC yang nyaman menuju area Berawa, Batu Bolong, Echo Beach, hingga Pererenan."
+    }
+  },
+  {
+    "id": "ungasan-uluwatu",
+    "destination": "Ungasan / Uluwatu",
+    "price": 400000,
+    "estimate": {
+      "en": "40 - 60 mins",
+      "id": "40 - 60 menit"
+    },
+    "tag": {
+      "en": "Cliffs & Sunset Beaches",
+      "id": "Tebing & Pantai Sunset"
+    },
+    "description": {
+      "en": "Hassle-free transfer to Bukit Peninsula clifftop villas, Bingin, Padang Padang, and Uluwatu.",
+      "id": "Transfer bebas repot menuju vila tebing Bukit Peninsula, Bingin, Padang Padang, dan Uluwatu."
+    }
+  },
+  {
+    "id": "ubud",
+    "destination": "Ubud",
+    "price": 400000,
+    "estimate": {
+      "en": "60 - 90 mins",
+      "id": "60 - 90 menit"
+    },
+    "tag": {
+      "en": "Cultural Highlands",
+      "id": "Pusat Budaya & Alam"
+    },
+    "description": {
+      "en": "Relaxed scenic ride from Ngurah Rai Airport straight into the tranquil jungle retreats of Ubud.",
+      "id": "Perjalanan santai dari Bandara Ngurah Rai langsung menuju resor alam dan pusat budaya Ubud."
+    }
+  }
+]

@@ -86,6 +86,24 @@
       "en": "Car Pricelist",
       "id": "Pricelist Mobil"
     },
+    "airportTransfer": {
+      "eyebrow": {
+        "en": "NGURAH RAI AIRPORT (DPS) PICKUP & DROP-OFF",
+        "id": "ANTAR JEMPUT BANDARA NGURAH RAI (DPS)"
+      },
+      "title": {
+        "en": "Stress-free Bali Airport Transfer",
+        "id": "Antar Jemput Bandara Bali Tanpa Repot"
+      },
+      "description": {
+        "en": "Land smoothly in Bali with our punctual private driver waiting at arrivals with your name sign. Transparent fixed rates per car to Canggu, Seminyak, Jimbaran, Nusa Dua, Uluwatu, and Ubud.",
+        "id": "Mendarat tenang di Bali bersama supir privat kami yang siap menyambut di pintu kedatangan. Harga tetap per mobil menuju Canggu, Seminyak, Jimbaran, Nusa Dua, Uluwatu, dan Ubud."
+      },
+      "cta": {
+        "en": "View Transfer Rates",
+        "id": "Lihat Tarif Bandara"
+      }
+    },
     "cta": {
       "en": "Ready for your Bali adventure?",
       "id": "Siap untuk petualangan Bali?"

@@ -1,376 +1,624 @@
 [
   {
-    "id": "nusa-penida",
-    "categoryId": "full-day",
-    "slug": "nusa-penida-tour",
+    "id": "ubud-tour",
+    "slug": "ubud-tour",
+    "is_populer": true,
+    "duration": {
+      "en": "8 - 10 hours",
+      "id": "8 - 10 jam"
+    },
+    "startTime": null,
     "price": 750000,
     "priceUnit": {
-      "en": "person",
-      "id": "orang"
+      "en": "car",
+      "id": "mobil"
     },
-    "thumbnail": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1800&q=90",
-    "title": {
-      "en": "Nusa Penida Tour",
-      "id": "Tur Nusa Penida"
+    "priceIncludeCar": {
+      "hiace": 1350000
     },
-    "shortDescription": {
-      "en": "Explore dramatic cliffs, turquoise coves and island life.",
-      "id": "Jelajahi tebing dramatis, teluk biru, dan kehidupan pulau."
-    },
-    "content": {
-      "en": "<p>Escape to a wild and beautiful island just off Bali’s coast. Spend the day discovering iconic viewpoints, quiet coves and the clear waters of Nusa Penida.</p><h2>An island made for exploring</h2><p>Our local team takes care of the details, so you can enjoy the scenery at your own pace.</p><ul><li>Private island transport</li><li>Local driver and guide</li><li>Time to swim and take it all in</li></ul>",
-      "id": "<p>Jelajahi pulau yang indah di lepas pantai Bali. Nikmati pemandangan ikonis, teluk yang tenang, dan air jernih Nusa Penida.</p><h2>Pulau untuk dijelajahi</h2><p>Tim lokal kami mengurus semuanya agar Anda dapat menikmati pemandangan dengan santai.</p><ul><li>Transportasi privat di pulau</li><li>Pengemudi dan pemandu lokal</li><li>Waktu untuk berenang dan bersantai</li></ul>"
-    },
-    "itinerary": [
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Fast Boat Transfer & Harbor Pickup",
-          "id": "Penyeberangan Fast Boat & Penjemputan Pelabuhan"
-        },
-        "description": {
-          "en": "Depart from Sanur harbor on a fast boat crossing the sea to Nusa Penida, welcomed directly by your friendly private driver.",
-          "id": "Berangkat dari pelabuhan Sanur menyeberangi selat menuju Nusa Penida dan disambut langsung oleh sopir privat lokal kami."
-        }
-      },
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Kelingking Beach & T-Rex Cliff Viewpoint",
-          "id": "Pantai Kelingking & Pemandangan Tebing T-Rex"
-        },
-        "description": {
-          "en": "Witness the world-famous cliff formation shaped like a dinosaur, towering over powdery white sands and brilliant turquoise waters.",
-          "id": "Menyaksikan tebing ikonis berbentuk T-Rex yang menjulang megah di atas pasir putih dan hamparan air laut biru toska."
-        }
-      },
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Broken Beach & Angel's Billabong",
-          "id": "Broken Beach & Kolam Alami Angel's Billabong"
-        },
-        "description": {
-          "en": "Marvel at a giant circular limestone bridge where ocean waves roll in, and see the natural crystal-clear tidal infinity pool.",
-          "id": "Kagumi jembatan tebing kapur melingkar tempat ombak samudra masuk, serta kolam pasang surut alami dengan air sebening kristal."
-        }
-      },
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Crystal Bay Beach Relaxation",
-          "id": "Santai di Pantai Crystal Bay"
-        },
-        "description": {
-          "en": "Relax on a tranquil palm-fringed bay, soak in the afternoon island sun, or take a refreshing swim before the return boat trip.",
-          "id": "Bersantai di pantai teduh berderet pohon kelapa, menikmati angin sejuk pulau atau berenang segar sebelum kembali ke Bali."
-        }
-      }
-    ]
-  },
-  {
-    "id": "kintamani",
-    "categoryId": "full-day",
-    "slug": "kintamani-tour",
-    "price": 600000,
-    "priceUnit": {
-      "en": "person",
-      "id": "orang"
-    },
-    "thumbnail": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1800&q=85",
-    "title": {
-      "en": "Kintamani Tour",
-      "id": "Tur Kintamani"
-    },
-    "shortDescription": {
-      "en": "Volcanic views, cool mountain air and a taste of Bali.",
-      "id": "Pemandangan gunung berapi, udara sejuk, dan cita rasa Bali."
-    },
-    "content": {
-      "en": "<p>Travel into Bali’s green highlands for a refreshing day among volcanic landscapes, ancient temples, and local artisan culture.</p><h2>The refreshing highlands</h2><p>Breathe in the cool mountain breeze while taking in majestic panoramic views across Mount Batur and its crater lake.</p><ul><li>Private air-conditioned car & driver</li><li>Scenic caldera viewpoint</li><li>Coffee tasting and temple visits</li></ul>",
-      "id": "<p>Jelajahi dataran tinggi Bali yang hijau untuk menikmati lanskap vulkanik, pura bersejarah, dan budaya lokal yang kaya.</p><h2>Kesejukan dataran tinggi</h2><p>Hirup udara segar pegunungan sambil menikmati pemandangan spektakuler Gunung Batur dan danau kalderanya.</p><ul><li>Mobil ber-AC privat & sopir berpengalaman</li><li>Titik pandang kaldera terbaik</li><li>Mencicipi kopi dan kunjungan pura</li></ul>"
-    },
-    "itinerary": [
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Mount Batur Panorama & Lake Caldera",
-          "id": "Panorama Gunung Batur & Danau Kaldera"
-        },
-        "description": {
-          "en": "Take in sweeping 180-degree vistas of the majestic active volcano and glistening Lake Batur from the edge of Kintamani ridge.",
-          "id": "Menikmati panorama 180 derajat Gunung Batur yang megah dan kilauan Danau Batur dari ketinggian perbukitan Kintamani."
-        }
-      },
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Organic Coffee Plantation & Tasting",
-          "id": "Perkebunan Kopi & Mencicipi Teh Herbal"
-        },
-        "description": {
-          "en": "Stroll through lush agro-tourism gardens, learn traditional roasting methods, and sample aromatic Balinese coffees and spiced teas.",
-          "id": "Menyusuri kebun agrowisata yang asri, melihat proses sangrai tradisional, dan mencicipi aneka kopi serta teh rempah khas Bali."
-        }
-      },
-      {
-        "thumbnail": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80",
-        "title": {
-          "en": "Tirta Empul Holy Water Spring Temple",
-          "id": "Pura Tirta Empul & Mata Air Suci"
-        },
-        "description": {
-          "en": "Discover a sacred 10th-century water temple fed by natural bubbling mountain springs, famous for its serene spiritual cleansing pools.",
-          "id": "Mengunjungi pura bersejarah abad ke-10 dengan mata air alami pegunungan yang jernih, terkenal dengan kolam penyucian spiritualnya."
-        }
-      }
-    ]
-  },
-  {
-    "id": "ubud",
-    "categoryId": "full-day",
-    "slug": "ubud-tour",
-    "price": 550000,
-    "priceUnit": {
-      "en": "person",
-      "id": "orang"
-    },
-    "thumbnail": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1800&q=85",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tegalalang_Rice_Terrace_-_Subak_Ceking_on_Bali_29.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Tegalalang_Rice_Terrace_-_Subak_Ceking_on_Bali_29.jpg?width=1600",
     "title": {
       "en": "Ubud Tour",
       "id": "Tur Ubud"
     },
     "shortDescription": {
-      "en": "Experience the serene side of Bali among temples and rice fields.",
-      "id": "Nikmati sisi tenang Bali di antara pura dan sawah."
+      "en": "Discover Ubud's lush rice terraces, sacred monkey forest, royal palace, traditional crafts, and tropical waterfall.",
+      "id": "Jelajahi terasering sawah Ubud yang hijau, Monkey Forest, istana kerajaan, sentra kerajinan, hingga air terjun tropis."
     },
     "content": {
-      "en": "<p>Discover Ubud’s rich artistic heritage, emerald rice terraces, and tranquil spiritual hideaways with a knowledgeable local guide.</p><h2>The cultural heart of Bali</h2><p>Ubud blends peaceful natural scenery with inspiring art galleries, royal architecture, and sacred forests.</p><ul><li>Private hotel pickup and drop-off</li><li>Personal local driver & guide</li><li>Flexible stops and photography time</li></ul>",
-      "id": "<p>Jelajahi kekayaan seni Ubud, hamparan sawah bertingkat, dan tempat peristirahatan spiritual bersama pemandu lokal.</p><h2>Jantung budaya Bali</h2><p>Ubud memadukan ketenangan alam pedesaan dengan galeri seni, arsitektur istana, dan hutan suci yang teduh.</p><ul><li>Penjemputan dan pengantaran privat di hotel</li><li>Sopir & pemandu lokal berpengalaman</li><li>Waktu kunjungan santai dan fleksibel</li></ul>"
+      "en": "<p>Immerse yourself in the artistic and spiritual heart of Bali on this full-day private Ubud tour. From tasting locally roasted Balinese coffee and admiring traditional paintings and silver craftsmanship to walking beneath the sacred forest canopy and gazing over emerald rice terraces, every stop captures Ubud's timeless charm.</p><h2>Highlights of your Ubud day</h2><p>Travel comfortably in a private air-conditioned car with your friendly local driver, moving smoothly at your own pace with plenty of time for photos, shopping, and lunch overlooking the valleys.</p><ul><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Flexible pacing across 8 iconic cultural & natural Ubud spots</li><li>Upgrade available to Toyota Hiace for groups up to 10 guests</li></ul>",
+      "id": "<p>Selami jantung seni dan budaya Bali melalui tur privat seharian penuh di Ubud. Mulai dari mencicipi kopi lokal Bali, menyaksikan keindahan lukisan tradisional dan kerajinan perak Celuk, menyusuri rimbunnya Monkey Forest, hingga menikmati panorama sawah bertingkat Uma Ceking dan Air Terjun Tegenungan.</p><h2>Daya tarik utama Tur Ubud</h2><p>Nikmati perjalanan santai dengan mobil privat ber-AC dan supir lokal ramah yang siap menyesuaikan ritme kunjungan Anda agar tetap nyaman untuk berfoto, berbelanja oleh-oleh, dan bersantap siang.</p><ul><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Rute fleksibel mencakup 8 destinasi budaya & alam ikonis Ubud</li><li>Tersedia pilihan upgrade Toyota Hiace untuk rombongan hingga 10 orang</li></ul>"
     },
     "itinerary": [
       {
-        "thumbnail": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Bali_003_-_Ubud_-_famous_lukaw_coffee.jpg?width=900",
         "title": {
-          "en": "Sacred Monkey Forest Sanctuary",
-          "id": "Hutan Suci Sacred Monkey Forest"
+          "en": "Satria Coffee Plantation",
+          "id": "Perkebunan Kopi Satria"
         },
         "description": {
-          "en": "Walk under ancient banyan trees among sacred temple ruins and encounter friendly Balinese long-tailed monkeys in their natural habitat.",
-          "id": "Menyusuri jalan setapak di bawah pohon beringin kuno, candi bersejarah, dan berinteraksi dengan monyet ekor panjang yang ramah."
+          "en": "Walk through fragrant tropical spice gardens, learn traditional Balinese coffee roasting, and sample aromatic herbal teas and local coffees.",
+          "id": "Menyusuri kebun rempah tropis yang asri, melihat proses sangrai kopi tradisional Bali, dan mencicipi aneka teh herbal serta kopi khas."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ubud_Bali_Indonesia_The_Market.jpg?width=900",
         "title": {
-          "en": "Tegalalang Rice Terraces",
-          "id": "Undakan Sawah Terasering Tegalalang"
+          "en": "Semar Painting Gallery",
+          "id": "Galeri Lukisan Semar"
         },
         "description": {
-          "en": "Admire the iconic sculpted green hillside paddies built with the ancient Subak irrigation system, surrounded by coconut palms.",
-          "id": "Mengagumi keindahan undakan sawah hijau menakjubkan dengan sistem irigasi tradisional Subak yang diakui dunia."
+          "en": "Explore authentic Balinese fine art and watch talented local painters bring classical folklore and island scenery to life on canvas.",
+          "id": "Menikmati karya seni lukis autentik Bali dan melihat langsung para seniman lokal melukis kisah klasik serta keindahan alam pulau di atas kanvas."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Macaca_fascicularis,_Ubud_Monkey_Forest,_Bali,_20220822_0957_9910.jpg?width=900",
         "title": {
-          "en": "Ubud Royal Palace & Traditional Art Market",
-          "id": "Puri Saren Agung & Pasar Seni Ubud"
+          "en": "Sacred Monkey Forest",
+          "id": "Hutan Suci Monkey Forest"
         },
         "description": {
-          "en": "Step into historical royal courtyards and browse vibrant market stalls filled with handmade silk scarves, woodcarvings, and handicrafts.",
-          "id": "Melihat kemegahan istana kerajaan Ubud dan berburu suvenir kerajinan tangan, tenun sutra, serta ukiran kayu khas seniman lokal."
+          "en": "Stroll under towering ancient banyan trees among moss-covered jungle temples inhabited by playful Balinese long-tailed macaques.",
+          "id": "Berjalan di bawah teduhnya pohon beringin kuno di antara pura berlumut yang menjadi habitat alami monyet ekor panjang Bali."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ubud_Palace,_Bali,_Indonesia,_20220822_0904_9820.jpg?width=900",
+        "title": {
+          "en": "Ubud Royal Palace",
+          "id": "Puri Saren Agung (Istana Ubud)"
+        },
+        "description": {
+          "en": "Step inside the historic royal residence in central Ubud to admire intricate stone carvings, golden gates, and classical Balinese pavilions.",
+          "id": "Mengunjungi istana kerajaan bersejarah di jantung Ubud untuk mengagumi ukiran batu halus, gerbang bersepuh emas, dan arsitektur klasik Bali."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ubud_Market.JPG?width=900",
+        "title": {
+          "en": "Ubud Traditional Art Market",
+          "id": "Pasar Seni Ubud"
+        },
+        "description": {
+          "en": "Browse vibrant stalls filled with handwoven rattan bags, silk scarves, wood carvings, batik textiles, and unique Bali souvenirs.",
+          "id": "Menjelajahi kios-kios penuh warna berisi tas rotan anyaman tangan, syal sutra, ukiran kayu, kain batik, dan suvenir khas Bali."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice_terraces_on_Bali_-_Tegalalang_Rice_Terrace_-_Indonesia_04.jpg?width=900",
+        "title": {
+          "en": "Uma Ceking Rice Terrace",
+          "id": "Terasering Sawah Uma Ceking"
+        },
+        "description": {
+          "en": "Take in sweeping views of sculpted emerald rice paddies framed by swaying coconut palms and traditional Subak irrigation channels.",
+          "id": "Mengagumi hamparan undakan sawah hijau berundak yang berpadu dengan deretan pohon kelapa serta sistem irigasi tradisional Subak."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tegenungan_Waterfall_2017-08-18_(2).jpg?width=900",
+        "title": {
+          "en": "Tegenungan Waterfall",
+          "id": "Air Terjun Tegenungan"
+        },
+        "description": {
+          "en": "Feel the cool mist of one of Bali's most picturesque jungle waterfalls, surrounded by lush greenery and scenic viewpoint decks.",
+          "id": "Merasakan kesegaran embun salah satu air terjun terindah di Bali yang dikelilingi lembah hijau dan spot foto panorama."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_Gate,_Ubud_Palace,_Bali_1639.jpg?width=900",
+        "title": {
+          "en": "Celuk Silver Village",
+          "id": "Desa Kerajinan Perak Celuk"
+        },
+        "description": {
+          "en": "Visit Bali's famed artisan village where master silversmiths handcraft fine silver and gold jewelry using centuries-old techniques.",
+          "id": "Mengunjungi desa pengrajin ternama di Bali tempat para pandai perak membuat perhiasan perak dan emas halus secara manual."
         }
       }
     ]
   },
   {
-    "id": "atv",
-    "categoryId": "activity",
-    "slug": "atv-adventure",
-    "price": 450000,
-    "priceUnit": {
-      "en": "person",
-      "id": "orang"
+    "id": "uluwatu-tour",
+    "slug": "uluwatu-tour",
+    "is_populer": true,
+    "duration": {
+      "en": "8 - 10 hours",
+      "id": "8 - 10 jam"
     },
-    "thumbnail": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1800&q=85",
+    "startTime": null,
+    "price": 750000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1350000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluwatu@bali.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluwatu@bali.jpg?width=1600",
     "title": {
-      "en": "ATV Adventure",
-      "id": "Petualangan ATV"
+      "en": "Uluwatu Tour",
+      "id": "Tur Uluwatu"
     },
     "shortDescription": {
-      "en": "Take the scenic route through jungle trails and village lanes.",
-      "id": "Susuri jalur hutan dan jalan desa yang indah."
+      "en": "South Bali's finest white-sand beaches, towering cliffs, GWK statue, clifftop Uluwatu Temple, Kecak dance, and Jimbaran sunset seafood.",
+      "id": "Pantai pasir putih terbaik Bali Selatan, tebing megah, patung GWK, Pura Uluwatu, Tari Kecak, dan makan malam seafood di Pantai Jimbaran."
     },
     "content": {
-      "en": "<p>Ride through Bali’s backroads on a guided ATV quad bike adventure through bamboo forests, muddy trails, river streams, and dark tunnels.</p><h2>Off-road excitement</h2><p>Designed for both beginners and experienced riders, with professional instructors and full safety gear provided.</p><ul><li>All-terrain quad bike (single or tandem)</li><li>Safety gear: helmet and gumboots</li><li>Shower facilities and Indonesian lunch</li></ul>",
-      "id": "<p>Kendarai quad bike ATV menembus jalur tersembunyi Bali melintasi hutan bambu, lintasan lumpur, aliran sungai, dan terowongan gua.</p><h2>Keseruan off-road</h2><p>Cocok untuk pemula maupun yang berpengalaman, lengkap dengan instruktur profesional dan perlengkapan keamanan berstandar internasional.</p><ul><li>Unit quad bike bertenaga (single atau tandem)</li><li>Perlengkapan aman: helm & sepatu boots</li><li>Fasilitas shower dan makan siang prasmanan</li></ul>"
+      "en": "<p>Explore the dramatic southern coastline of the Bukit Peninsula on an unforgettable Uluwatu day tour. Hop between crystal-clear beaches framed by limestone cliffs, marvel at the monumental Garuda Wisnu Kencana statue, watch the mesmerizing sunset Kecak fire dance at Uluwatu Temple, and close the evening with freshly grilled seafood right on Jimbaran Beach.</p><h2>The ultimate South Bali sunset journey</h2><p>Your private driver takes care of every transfer across South Bali's scenic coastal roads so you can soak up the sun, culture, and ocean breeze effortlessly.</p><ul><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Covers South Bali's top beaches, cultural landmarks, and sunset show</li><li>Upgrade available to Toyota Hiace for groups up to 10 guests</li></ul>",
+      "id": "<p>Jelajahi garis pantai selatan Semenanjung Bukit yang spektakuler dalam tur seharian penuh ke Uluwatu. Nikmati pantai berpasir putih dengan tebing kapur menjulang, megahnya patung Garuda Wisnu Kencana, pertunjukan Tari Kecak saat matahari terbenam di Pura Uluwatu, hingga makan malam seafood segar di tepi Pantai Jimbaran.</p><h2>Perjalanan sunset terbaik di Bali Selatan</h2><p>Supir privat kami akan mengantar Anda menyusuri rute pesisir selatan Bali yang menawan dengan nyaman agar Anda bisa menikmati pantai, budaya, dan kuliner tanpa terburu-buru.</p><ul><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Mencakup pantai-pantai ikonis, GWK, Pura Uluwatu, Tari Kecak & Jimbaran</li><li>Tersedia pilihan upgrade Toyota Hiace untuk rombongan hingga 10 orang</li></ul>"
     },
     "itinerary": [
       {
-        "thumbnail": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantai_Nusa_Dua_Bali.jpg?width=900",
         "title": {
-          "en": "Safety Briefing & Equipment Fitting",
-          "id": "Briefing Keamanan & Persiapan Perlengkapan"
+          "en": "Nusa Dua Beach",
+          "id": "Pantai Nusa Dua"
         },
         "description": {
-          "en": "Meet your instructor, get fitted with safety helmets and boots, and complete a brief test-track trial to get familiar with controls.",
-          "id": "Bertemu instruktur berpengalaman, memakai helm serta sepatu pelindung, dan latihan singkat mengemudikan ATV di arena latihan."
+          "en": "Begin your coastal journey along calm turquoise waters, manicured palm-lined promenades, and soft white sands in Nusa Dua.",
+          "id": "Memulai perjalanan pesisir dengan air laut biru tenang, taman pantai yang rapi, serta hamparan pasir putih lembut di Nusa Dua."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandawa_Beach,_Kuta_Selatan_-_Bali.jpg?width=900",
         "title": {
-          "en": "Jungle Trails, Mud Tracks & Rice Fields",
-          "id": "Lintasan Hutan, Kubangan Lumpur & Sawah"
+          "en": "Pandawa Beach",
+          "id": "Pantai Pandawa"
         },
         "description": {
-          "en": "Conquer adrenaline-pumping dirt trails, deep mud splash zones, quiet bamboo groves, and open village rice paddy landscapes.",
-          "id": "Menaklukkan rute off-road seru penuh kubangan lumpur menantang, rimbunnya hutan bambu, dan jalan pedesaan yang asri."
+          "en": "Drive through towering carved limestone cliffs guarded by Pandawa statues opening onto a pristine blue ocean bay.",
+          "id": "Melintasi jalan di antara tebing kapur menjulang dengan pahatan patung Pandawa menuju teluk laut biru yang memukau."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantai_Pandawa.jpg?width=900",
         "title": {
-          "en": "Cave Tunnel Ride & River Rapids Crossing",
-          "id": "Lintasan Terowongan Gua & Menyeberang Sungai"
+          "en": "Tanah Barak Cliff",
+          "id": "Tebing Tanah Barak"
         },
         "description": {
-          "en": "Ride right through a dark carved rock tunnel and splash through rocky shallow river beds before returning for hot showers and lunch.",
-          "id": "Menerobos terowongan gua batu yang spektakuler dan membelah aliran air sungai berbatu sebelum mandi hangat dan makan siang."
+          "en": "Stop at the viral photogenic canyon corridor sliced cleanly through towering white limestone cliffs leading toward the sea.",
+          "id": "Berhenti di koridor tebing kapur tinggi yang estetik dan ikonis dengan pemandangan langsung mengarah ke birunya samudra."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Pantai_Melasti,_Bali.jpg?width=900",
+        "title": {
+          "en": "Melasti Beach",
+          "id": "Pantai Melasti"
+        },
+        "description": {
+          "en": "Descend winding cliffside roads to one of Bali's cleanest southern beaches, celebrated for vibrant turquoise water and white limestone backdrop.",
+          "id": "Menyusuri jalan berliku di tebing menuju salah satu pantai terbersih di Bali Selatan dengan air toska jernih dan latar tebing putih."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Garuda_Wisnu_Kencana_Bali.jpg?width=900",
+        "title": {
+          "en": "Garuda Wisnu Kencana Cultural Park",
+          "id": "Taman Budaya Garuda Wisnu Kencana (GWK)"
+        },
+        "description": {
+          "en": "Stand beneath the colossal 121-meter copper-and-brass statue of Lord Vishnu riding the mythical Garuda amid dramatic limestone plazas.",
+          "id": "Menyaksikan kemegahan patung monumental setinggi 121 meter Dewa Wisnu menunggang Garuda di tengah tebing kapur yang dramatis."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluwatu@bali.jpg?width=900",
+        "title": {
+          "en": "Uluwatu Temple",
+          "id": "Pura Luhur Uluwatu"
+        },
+        "description": {
+          "en": "Walk along a dramatic 70-meter cliff edge at one of Bali's six key directional sea temples overlooking endless Indian Ocean horizons.",
+          "id": "Menyusuri tepi tebing setinggi 70 meter di salah satu pura laut paling suci di Bali yang menghadap langsung ke Samudra Hindia."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Kecak_and_Fire_Dance_at_Uluwatu_Temple_in_Bali,_Indonesia.jpg?width=900",
+        "title": {
+          "en": "Kecak & Fire Dance Performance",
+          "id": "Pertunjukan Tari Kecak & Api"
+        },
+        "description": {
+          "en": "Experience the hypnotic rhythmic chanting of dozens of performers enacting the Ramayana epic at an open-air clifftop amphitheater as the sun sets.",
+          "id": "Menyaksikan paduan suara ritmis puluhan penari membawakan kisah epik Ramayana di panggung tebing terbuka saat matahari terbenam."
+        }
+      },
+      {
+        "thumbnail": "https://images.unsplash.com/photo-1575573331674-f55d59d79086?auto=format&fit=crop&w=900&q=80",
+        "title": {
+          "en": "Jimbaran Seafood Dinner on the Beach",
+          "id": "Makan Malam Seafood di Pantai Jimbaran"
+        },
+        "description": {
+          "en": "End your evening with your toes in the sand enjoying freshly grilled seafood by candlelight along tranquil Jimbaran Bay.",
+          "id": "Menutup hari dengan bersantap seafood bakar segar langsung di atas pasir Pantai Jimbaran diterangi cahaya lilin yang romantis."
         }
       }
     ]
   },
   {
-    "id": "rafting",
-    "categoryId": "activity",
-    "slug": "rafting-adventure",
-    "price": 350000,
-    "priceUnit": {
-      "en": "person",
-      "id": "orang"
+    "id": "lempuyang-tour",
+    "slug": "lempuyang-tour",
+    "is_populer": true,
+    "duration": {
+      "en": "8 - 10 hours",
+      "id": "8 - 10 jam"
     },
-    "thumbnail": "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=1800&q=85",
+    "startTime": "05:00",
+    "price": 850000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1550000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Pura_Lempuyang_Luhur.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Bali_Pura_Lempuyang_Luhur.jpg?width=1600",
     "title": {
-      "en": "Rafting Adventure",
-      "id": "Petualangan Arung Jeram"
+      "en": "Lempuyang Tour",
+      "id": "Tur Lempuyang"
     },
     "shortDescription": {
-      "en": "Paddle through lush river valleys and tropical scenery.",
-      "id": "Mengarungi lembah hijau dan pemandangan tropis."
+      "en": "Journey to East Bali's iconic Gate of Heaven framing Mount Agung, plus the royal water palaces of Tirta Gangga and Taman Ujung.",
+      "id": "Kunjungi Gerbang Surga Pura Lempuyang berlatar Gunung Agung, dilanjutkan ke istana air Tirta Gangga dan Taman Ujung."
     },
     "content": {
-      "en": "<p>Share a memorable white-water river journey down the pristine Ayung River valley with expert river guides and breathtaking rainforest views.</p><h2>Adrenaline in nature</h2><p>Tackle exciting Class II & III rapids past secret waterfalls, dramatic stone cliffs, and dense tropical foliage.</p><ul><li>12 km scenic river rafting course</li><li>Certified professional river guide in every boat</li><li>Complete safety gear, shower and buffet lunch</li></ul>",
-      "id": "<p>Nikmati petualangan arung jeram seru menyusuri Sungai Ayung yang asri bersama instruktur profesional dan panorama lembah tropis.</p><h2>Sensasi alam yang memukau</h2><p>Taklukkan jeram tingkat II & III melewati air terjun tersembunyi, tebing berukir relief Ramayana, dan pepohonan hijau nan rimbun.</p><ul><li>Jalur arung jeram sepanjang 12 km</li><li>Pemandu berlisensi di setiap perahu karet</li><li>Peralatan lengkap, ruang bilas hangat & makan siang</li></ul>"
+      "en": "<p>Set off early at 05:00 AM toward scenic East Bali to beat the crowds at the world-famous Gate of Heaven at Pura Lempuyang. After capturing the iconic Mount Agung view, continue through Karangasem's royal heritage at Tirta Gangga Water Palace and the grand lakeside gardens of Taman Ujung.</p><h2>East Bali's royal & sacred landmarks</h2><p>An early morning pickup ensures clear mountain skies, softer light for photography, and a relaxed drive back to your hotel in a comfortable private vehicle.</p><ul><li>Early 05:00 AM hotel pickup for the clearest Mount Agung views</li><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Upgrade available to Toyota Hiace for groups up to 10 guests</li></ul>",
+      "id": "<p>Berangkat pagi pukul 05.00 WITA menuju pesona Bali Timur agar tiba lebih awal di Gerbang Surga Pura Lempuyang. Setelah mengabadikan momen ikonis berlatar megahnya Gunung Agung, perjalanan berlanjut menuju warisan kerajaan Karangasem di Istana Air Tirta Gangga dan Taman Ujung Sukasada.</p><h2>Pesona sakral & kerajaan Bali Timur</h2><p>Penjemputan lebih pagi membantu Anda mendapatkan langit pegunungan yang cerah, pencahayaan foto terbaik, serta perjalanan pulang yang tetap santai bersama supir privat kami.</p><ul><li>Penjemputan pagi pukul 05.00 untuk pemandangan Gunung Agung paling cerah</li><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Tersedia pilihan upgrade Toyota Hiace untuk rombongan hingga 10 orang</li></ul>"
     },
     "itinerary": [
       {
-        "thumbnail": "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Pura_Penataran_Lempuyang_Bali_492102459.jpg?width=900",
         "title": {
-          "en": "River Safety Briefing & Equipment",
-          "id": "Pengarahan Keamanan & Pemakaian Pelampung"
+          "en": "Lempuyang Temple — Gate of Heaven",
+          "id": "Pura Lempuyang — Gerbang Surga"
         },
         "description": {
-          "en": "Put on life jackets and lightweight helmets, receive paddle instructions, and descend into the spectacular Ayung river valley.",
-          "id": "Mengenakan pelampung dan helm keselamatan, mendapat panduan mendayung dari instruktur, dan turun menuju bibir lembah Sungai Ayung."
+          "en": "Stand between the majestic Balinese split gates overlooking clouds and the towering silhouette of sacred Mount Agung.",
+          "id": "Berfoto di antara gerbang candi bentar megah yang membingkai awan dan siluet gagah Gunung Agung dari ketinggian."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirta_Gangga_water_palace,_Bali,_Indonesia.JPG?width=900",
         "title": {
-          "en": "12km River Rapids & Natural Waterfalls",
-          "id": "12 KM Jeram Sungai & Air Terjun Alami"
+          "en": "Tirta Gangga Water Palace",
+          "id": "Istana Air Tirta Gangga"
         },
         "description": {
-          "en": "Navigate thrilling rapids, stop by a cascading natural waterfall for photos, and admire ancient carved cliff reliefs along the route.",
-          "id": "Mengarungi jeram seru selama kurang lebih 2 jam, berfoto di air terjun alami, dan menikmati relief pahatan artistik di tebing sungai."
+          "en": "Step across ornamental stone tiles floating over crystal-clear spring pools filled with vibrant koi fish, tiered fountains, and lush gardens.",
+          "id": "Melangkah di atas batu pijakan kolam mata air jernih yang dipenuhi ikan koi, air mancur bertingkat, dan taman kerajaan yang sejuk."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ujung_Water_Palace_-_Main_Building.JPG?width=900",
         "title": {
-          "en": "Hot Showers & Buffet Lunch with Valley View",
-          "id": "Bilas Hangat & Makan Siang Pemandangan Ngarai"
+          "en": "Taman Ujung Water Garden",
+          "id": "Taman Ujung Sukasada"
         },
         "description": {
-          "en": "Freshen up in clean modern shower facilities, then savor a generous buffet spread of local Balinese dishes overlooking the valley.",
-          "id": "Membersihkan diri di ruang shower yang nyaman, lalu menikmati hidangan prasmanan lezat sambil menikmati suasana lembah yang tenang."
+          "en": "Wander across grand stone bridges and historic royal pavilions blending Balinese and European architecture between mountains and sea.",
+          "id": "Menyusuri jembatan batu megah dan paviliun kerajaan bersejarah perpaduan arsitektur Bali dan Eropa di antara gunung dan laut."
         }
       }
     ]
   },
   {
-    "id": "discovery",
-    "categoryId": "multi-day",
-    "slug": "bali-discovery",
-    "price": 2850000,
-    "priceUnit": {
-      "en": "person",
-      "id": "orang"
+    "id": "tulamben-amed-tour",
+    "slug": "tulamben-amed-tour",
+    "is_populer": false,
+    "duration": {
+      "en": "8 - 10 hours",
+      "id": "8 - 10 jam"
     },
-    "thumbnail": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=85",
-    "banner": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1800&q=85",
+    "startTime": null,
+    "price": 850000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1550000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificent_Sea_Anemone,_USAT_Liberty_Wreck,_Tulamben,_Bali,_Indonesia_imported_from_iNaturalist_photo_428500231.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificent_Sea_Anemone,_USAT_Liberty_Wreck,_Tulamben,_Bali,_Indonesia_imported_from_iNaturalist_photo_428500231.jpg?width=1600",
     "title": {
-      "en": "Bali Discovery",
-      "id": "Jelajah Bali"
+      "en": "Tulamben Amed Tour",
+      "id": "Tur Tulamben & Amed"
     },
     "shortDescription": {
-      "en": "Four days to discover the island’s varied landscapes and culture.",
-      "id": "Empat hari menjelajahi lanskap dan budaya Bali."
+      "en": "Head to Bali's premier northeast coast for world-class coral reef snorkeling and diving in Tulamben and Amed.",
+      "id": "Menuju pesisir timur laut Bali untuk pengalaman snorkeling dan diving terumbu karang kelas dunia di Tulamben dan Amed."
     },
     "content": {
-      "en": "<p>A considered multi-day journey from lively southern coastlines to cool northern highlands and sacred temple valleys.</p><h2>The complete Bali experience</h2><p>Leave every detail to our dedicated team so you can immerse yourself in the culture, flavors, and wonders of the Island of the Gods.</p><ul><li>4 days / 3 nights fully private curated itinerary</li><li>Dedicated private vehicle and personal driver throughout</li><li>Includes airport pickup, all entrance fees, and boat tickets</li></ul>",
-      "id": "<p>Perjalanan beberapa hari menjelajahi pesisir selatan yang memikat hingga dataran tinggi utara yang sejuk dan pura bersejarah.</p><h2>Pengalaman terlengkap di Bali</h2><p>Serahkan seluruh perencanaan kepada tim kami agar Anda dapat menikmati keindahan alam, budaya, dan kuliner Pulau Dewata dengan nyaman.</p><ul><li>Paket lengkap 4 hari / 3 malam privat terkurasi</li><li>Kendaraan privat & sopir berdedikasi sepanjang perjalanan</li><li>Termasuk penjemputan bandara, tiket masuk wisata, dan fast boat</li></ul>"
+      "en": "<p>Discover Bali's most celebrated underwater paradise along the serene black-sand coastline of Tulamben and Amed. Famous worldwide for the accessible USAT Liberty shipwreck and vibrant coral gardens just meters from the shore, this region offers crystal-clear visibility for both beginner snorkelers and certified divers.</p><h2>Underwater wonder on Bali's quiet coast</h2><p>Enjoy a scenic private drive past rice fields and coastal hills while your driver waits comfortably at the dive base and brings you safely back after your ocean adventure.</p><ul><li>Private round-trip car, petrol, and local driver</li><li>Ideal for USAT Liberty shipwreck diving & colorful reef snorkeling</li><li>Note: Entrance tickets and diving/snorkeling gear or activity fees are paid separately</li></ul>",
+      "id": "<p>Temukan surga bawah laut terbaik Bali di sepanjang pesisir pasir hitam yang tenang di Tulamben dan Amed. Terkenal di seluruh dunia berkat situs bangkai kapal USAT Liberty serta taman karang warna-warni yang dekat dari bibir pantai, kawasan ini ideal bagi pemula snorkeling maupun penyelam berpengalaman.</p><h2>Keajaiban bawah laut pesisir Bali Timur</h2><p>Nikmati perjalanan privat menyusuri panorama sawah dan bukit pesisir, sementara supir kami menunggu dengan nyaman hingga sesi menyelam dan snorkeling Anda selesai.</p><ul><li>Termasuk mobil privat PP, BBM, dan supir lokal</li><li>Spot terbaik untuk diving bangkai kapal USAT Liberty & snorkeling terumbu karang</li><li>Catatan: Tiket masuk dan biaya paket/peralatan diving atau snorkeling dibayar terpisah</li></ul>"
     },
     "itinerary": [
       {
-        "thumbnail": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificent_Sea_Anemone,_USAT_Liberty_Wreck,_Tulamben,_Bali,_Indonesia_imported_from_iNaturalist_photo_428500231.jpg?width=900",
         "title": {
-          "en": "Day 1: Airport Welcome & Uluwatu Sunset Temple",
-          "id": "Hari 1: Penjemputan Bandara & Sunset Tebing Uluwatu"
+          "en": "Tulamben — Diving & Snorkeling",
+          "id": "Tulamben — Diving & Snorkeling"
         },
         "description": {
-          "en": "Warm VIP airport greeting, hotel check-in, and an unforgettable afternoon at Uluwatu Cliff Temple overlooking the Indian Ocean.",
-          "id": "Penyambutan privat di bandara, check-in hotel, dilanjutkan kunjungan ke Pura Uluwatu di atas tebing megah menghadap Samudra Hindia."
+          "en": "Explore thriving coral reefs, sea anemones, tropical fish schools, and the famous shallow USAT Liberty shipwreck right off Tulamben's calm shore.",
+          "id": "Menjelajahi terumbu karang subur, anemon laut, ribuan ikan tropis, dan bangkai kapal bersejarah USAT Liberty tepat di perairan tenang Tulamben."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lovina-tour",
+    "slug": "lovina-tour",
+    "is_populer": false,
+    "duration": {
+      "en": "10 - 12 hours",
+      "id": "10 - 12 jam"
+    },
+    "startTime": "04:30",
+    "price": 900000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1550000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphins_and_Sunrise_in_Lovina,_Indonesia_Bali_-_panoramio.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphins_and_Sunrise_in_Lovina,_Indonesia_Bali_-_panoramio.jpg?width=1600",
+    "title": {
+      "en": "Lovina Tour",
+      "id": "Tur Lovina"
+    },
+    "shortDescription": {
+      "en": "Catch wild dolphins at sunrise in North Bali, swim & snorkel, chase Aling-Aling Waterfall, visit Bedugul Temple, and taste local chocolate.",
+      "id": "Saksikan lumba-lumba liar saat sunrise di Bali Utara, berenang & snorkeling, Air Terjun Aling-Aling, Pura Bedugul, dan pabrik cokelat."
+    },
+    "content": {
+      "en": "<p>Venture north at 04:30 AM to witness pods of wild dolphins gliding through golden sunrise waters off Lovina Beach. After your morning on the sea—complete with optional dolphin swimming and reef snorkeling—journey back through North Bali's lush highlands, visiting Aling-Aling Waterfall, iconic Bedugul lakeside temple, and a local Balinese chocolate factory.</p><h2>From North Bali's calm sea to cool mountain lakes</h2><p>Our private driver navigates the scenic highland mountain roads smoothly so you can rest between stops and make the most of North Bali in one full day.</p><ul><li>Early 04:30 AM pickup timed for Lovina sunrise dolphin watching</li><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Note: Entrance tickets and dolphin boat / snorkeling fees are paid separately</li></ul>",
+      "id": "<p>Berangkat pagi pukul 04.30 WITA menuju Bali Utara untuk menyaksikan kawanan lumba-lumba liar berenang di perairan tenang Pantai Lovina saat matahari terbit. Setelah menikmati suasana laut, berenang, dan snorkeling, perjalanan pulang melewati dataran tinggi sejuk menyambangi Air Terjun Aling-Aling, Pura Ulun Danu Bedugul, dan pabrik cokelat lokal.</p><h2>Dari laut utara hingga danau pegunungan sejuk</h2><p>Supir lokal kami berpengalaman melintasi jalur perbukitan Bali Utara dengan aman dan nyaman, memungkinkan Anda beristirahat di mobil di sela destinasi.</p><ul><li>Penjemputan pagi pukul 04.30 tepat waktu untuk sunrise dolphin Lovina</li><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Catatan: Tiket masuk serta biaya perahu dolphin / snorkeling dibayar terpisah</li></ul>"
+    },
+    "itinerary": [
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolphins_and_Sunrise_in_Lovina,_Indonesia_Bali_-_panoramio.jpg?width=900",
+        "title": {
+          "en": "Lovina Beach — Watch Wild Dolphins",
+          "id": "Pantai Lovina — Melihat Lumba-Lumba"
+        },
+        "description": {
+          "en": "Glide out on calm North Bali waters at dawn to watch wild pods of dolphins leap playfully against the glowing morning horizon.",
+          "id": "Berlayar di perairan tenang Bali Utara saat fajar untuk menyaksikan kawanan lumba-lumba liar melompat indah di bawah sinar matahari terbit."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Morning_of_Lovina_Beach_200507-6.jpg?width=900",
         "title": {
-          "en": "Day 2: Ubud Cultural Heritage & Tegalalang",
-          "id": "Hari 2: Pesona Budaya Ubud & Terasering Tegalalang"
+          "en": "Swimming with Dolphins",
+          "id": "Berenang Bersama Lumba-Lumba"
         },
         "description": {
-          "en": "Explore Sacred Monkey Forest, iconic green terraced rice fields, holy springs at Tirta Empul, and Ubud art handicraft markets.",
-          "id": "Menjelajahi Monkey Forest, hamparan sawah bertingkat Tegalalang, mata air suci Tirta Empul, dan galeri seni kerajinan Ubud."
+          "en": "Experience an unforgettable close-up ocean moment floating peacefully in clear tropical waters alongside passing dolphin pods.",
+          "id": "Rasakan momen tak terlupakan berenang santai di laut tropis yang jernih berdampingan dengan kawanan lumba-lumba di habitat alaminya."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Lagoon,Nusa_Lembongan-Bali.jpg?width=900",
         "title": {
-          "en": "Day 3: Nusa Penida Island Hop Adventure",
-          "id": "Hari 3: Petualangan Menyeberang ke Nusa Penida"
+          "en": "Lovina Coral Reef Snorkeling",
+          "id": "Snorkeling Terumbu Karang Lovina"
         },
         "description": {
-          "en": "Full day island excursion by speed boat exploring Kelingking Beach, Broken Beach, and Angel's Billabong crystal tide pools.",
-          "id": "Eksplorasi seharian penuh naik fast boat ke Nusa Penida mengunjungi tebing Pantai Kelingking, Broken Beach, dan Angel's Billabong."
+          "en": "Drift above Lovina's gentle shallow coral gardens teeming with colorful reef fish in calm, clear northern waters.",
+          "id": "Menikmati keindahan taman karang dangkal Lovina yang dipenuhi ikan-ikan tropis warna-warni di perairan utara yang tenang."
         }
       },
       {
-        "thumbnail": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=700&q=80",
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tegenungan_Waterfall_sideview.jpg?width=900",
         "title": {
-          "en": "Day 4: Coffee Tasting, Souvenirs & Airport Farewell",
-          "id": "Hari 4: Mencicipi Kopi, Belanja Oleh-oleh & Pengantaran"
+          "en": "Aling-Aling Waterfall",
+          "id": "Air Terjun Aling-Aling"
         },
         "description": {
-          "en": "Relaxed morning visit to local specialty coffee roasters and artisan souvenir stores, followed by private airport transfer for departure.",
-          "id": "Pagi santai mencicipi kopi Bali dan berbelanja oleh-oleh khas, diakhiri dengan pengantaran nyaman ke bandara untuk penerbangan pulang."
+          "en": "Discover a dramatic 35-meter twin waterfall tucked inside Sambangan's green gorge, famous for natural rock slides and refreshing pools.",
+          "id": "Menjelajahi air terjun kembar setinggi 35 meter di lembah hijau Sambangan yang terkenal dengan seluncuran batu alami dan kolam segarnya."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg?width=900",
+        "title": {
+          "en": "Bedugul Temple (Ulun Danu Beratan)",
+          "id": "Pura Ulun Danu Bedugul"
+        },
+        "description": {
+          "en": "Visit Bali's iconic floating water temple gracefully mirrored on misty Lake Beratan surrounded by cool highland mountains.",
+          "id": "Mengunjungi pura air ikonis Bali yang tampak terapung di permukaan Danau Beratan dengan latar pegunungan berkabut yang sejuk."
+        }
+      },
+      {
+        "thumbnail": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80",
+        "title": {
+          "en": "Bali Chocolate Factory",
+          "id": "Pabrik Cokelat Lokal Bali"
+        },
+        "description": {
+          "en": "Stop at an artisanal cacao workshop to see how organic Balinese cocoa beans are crafted into rich handmade chocolate bars.",
+          "id": "Singgah di rumah produksi cokelat lokal untuk melihat pengolahan biji kakao organik Bali sekaligus mencicipi aneka cokelat buatan tangan."
+        }
+      }
+    ]
+  },
+  {
+    "id": "padang-bai-snorkeling",
+    "slug": "padang-bai-snorkeling",
+    "is_populer": false,
+    "duration": {
+      "en": "6 - 8 hours",
+      "id": "6 - 8 jam"
+    },
+    "startTime": null,
+    "price": 800000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1450000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Lagoon,Nusa_Lembongan-Bali.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Lagoon,Nusa_Lembongan-Bali.jpg?width=1600",
+    "title": {
+      "en": "Padang Bai Snorkeling",
+      "id": "Snorkeling Padang Bai"
+    },
+    "shortDescription": {
+      "en": "Enjoy crystal-clear turquoise waters and vibrant tropical reef snorkeling at Padang Bai's famous Blue Lagoon.",
+      "id": "Nikmati air laut biru toska yang jernih dan snorkeling terumbu karang warna-warni di Blue Lagoon Padang Bai."
+    },
+    "content": {
+      "en": "<p>Escape to the tranquil eastern bay of Padang Bai for an easygoing ocean snorkeling trip at Blue Lagoon. Known for its warm, sheltered turquoise waters and rich coral gardens filled with reef fish and sea turtles, Blue Lagoon is one of Bali's best family-friendly snorkeling spots.</p><h2>Pure tropical lagoon clarity</h2><p>Travel stress-free with private hotel pickup and drop-off so you can focus purely on swimming, snorkeling, and relaxing by the beach.</p><ul><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Direct access to Blue Lagoon snorkeling harbor in Padang Bai</li><li>Great for beginners, couples, and families</li></ul>",
+      "id": "<p>Nikmati kesegaran teluk timur Padang Bai dalam perjalanan snorkeling santai di Blue Lagoon. Dikenal dengan air laut toska yang hangat, tenang, serta terumbu karang penuh ikan tropis dan penyu laut, Blue Lagoon adalah salah satu lokasi snorkeling ramah keluarga terbaik di Bali.</p><h2>Kejernihan laguna tropis yang memikat</h2><p>Bepergian tanpa repot dengan penjemputan dan pengantaran privat dari hotel sehingga Anda dapat fokus menikmati keindahan bawah laut dan bersantai di tepi pantai.</p><ul><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Akses mudah langsung ke dermaga snorkeling Blue Lagoon Padang Bai</li><li>Sangat cocok untuk pemula, pasangan, maupun keluarga</li></ul>"
+    },
+    "itinerary": [
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Lagoon,Nusa_Lembongan-Bali.jpg?width=900",
+        "title": {
+          "en": "Blue Lagoon — Snorkeling",
+          "id": "Blue Lagoon — Snorkeling"
+        },
+        "description": {
+          "en": "Dive into brilliant turquoise lagoon waters brimming with colorful staghorn corals, angelfish, clownfish, and calm sandy seafloors.",
+          "id": "Menyelam santai di perairan laguna biru toska yang dihuni terumbu karang indah, ikan badut, dan biota laut tropis yang ramah."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tanah-lot-tour",
+    "slug": "tanah-lot-tour",
+    "is_populer": false,
+    "duration": {
+      "en": "8 - 10 hours",
+      "id": "8 - 10 jam"
+    },
+    "startTime": null,
+    "price": 750000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1350000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg?width=1600",
+    "title": {
+      "en": "Tanah Lot Tour",
+      "id": "Tur Tanah Lot"
+    },
+    "shortDescription": {
+      "en": "Combine UNESCO Jatiluwih rice terraces, lively Canggu market & beach vibes, and golden sunset at iconic Tanah Lot sea temple.",
+      "id": "Padukan keindahan sawah UNESCO Jatiluwih, suasana pasar & pantai Canggu, serta sunset emas di Pura Tanah Lot."
+    },
+    "content": {
+      "en": "<p>Experience Bali's striking west-coast contrast on this relaxed full-day private tour. Gaze across the vast UNESCO-listed terraced rice landscapes of Jatiluwih, explore trendy boutiques and coastal cafes around Canggu Market and Canggu Beach, and culminate your day watching waves crash around the legendary sea temple of Tanah Lot.</p><h2>West Bali's rice hills & coastal sunset</h2><p>Enjoy door-to-door private transport with generous time at each stop for scenic walks, coffee breaks, and golden-hour photography.</p><ul><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Balanced blend of UNESCO highland nature, Canggu lifestyle, and iconic temple sunset</li><li>Upgrade available to Toyota Hiace for groups up to 10 guests</li></ul>",
+      "id": "<p>Nikmati perpaduan pesona alam dan pantai Bali Barat dalam tur privat seharian yang santai. Kagumi hamparan sawah berundak Jatiluwih warisan UNESCO, jelajahi suasana kreatif di Pasar & Pantai Canggu, lalu akhiri hari menyaksikan matahari terbenam di pura laut legendaris Tanah Lot.</p><h2>Hamparan sawah & sunset pesisir barat Bali</h2><p>Layanan transportasi privat door-to-door memberikan Anda keleluasaan waktu di setiap titik untuk berjalan santai, ngopi, dan mengabadikan golden hour.</p><ul><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Kombinasi sempurna alam UNESCO Jatiluwih, suasana Canggu, dan sunset Tanah Lot</li><li>Tersedia pilihan upgrade Toyota Hiace untuk rombongan hingga 10 orang</li></ul>"
+    },
+    "itinerary": [
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg?width=900",
+        "title": {
+          "en": "Tanah Lot Sea Temple",
+          "id": "Pura Tanah Lot"
+        },
+        "description": {
+          "en": "Marvel at Bali's most photographed ocean temple dramatically perched on a volcanic sea rock surrounded by rolling waves.",
+          "id": "Mengagumi pura laut paling ikonis di Bali yang berdiri megah di atas batu karang vulkanik di tengah deburan ombak samudra."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/1_bali_jatiluwih_rice_terrace_panorama.jpg?width=900",
+        "title": {
+          "en": "Jatiluwih Rice Fields",
+          "id": "Terasering Sawah Jatiluwih"
+        },
+        "description": {
+          "en": "Walk along tranquil pathways overlooking over 600 hectares of UNESCO-recognized Subak terraced paddies beneath Mount Batukaru.",
+          "id": "Berjalan santai menyusuri jalur di atas lebih dari 600 hektare sawah terasering Subak warisan UNESCO berlatar Gunung Batukaru."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Canggu_Beach.jpg?width=900",
+        "title": {
+          "en": "Canggu Market",
+          "id": "Pasar Kreatif Canggu"
+        },
+        "description": {
+          "en": "Browse curated local fashion, handmade jewelry, organic goods, and tropical island crafts in Canggu's vibrant market scene.",
+          "id": "Berburu fesyen lokal, perhiasan buatan tangan, produk organik, dan kerajinan kreatif khas kawasan Canggu."
+        }
+      },
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Canggu_beach.jpg?width=900",
+        "title": {
+          "en": "Canggu Beach",
+          "id": "Pantai Canggu"
+        },
+        "description": {
+          "en": "Unwind along Canggu's lively volcanic-sand surf shoreline with breezy beachfront lounges and laid-back coastal energy.",
+          "id": "Bersantai di sepanjang garis pantai selancar pasir hitam Canggu dengan angin laut sejuk dan suasana pesisir yang santai."
+        }
+      }
+    ]
+  },
+  {
+    "id": "kintamani-tour",
+    "slug": "kintamani-tour",
+    "is_populer": false,
+    "duration": {
+      "en": "6 - 8 hours",
+      "id": "6 - 8 jam"
+    },
+    "startTime": "02:00",
+    "price": 900000,
+    "priceUnit": {
+      "en": "car",
+      "id": "mobil"
+    },
+    "priceIncludeCar": {
+      "hiace": 1550000
+    },
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_from_Mount_Batur.jpg?width=1000",
+    "banner": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_from_Mount_Batur.jpg?width=1600",
+    "title": {
+      "en": "Kintamani Tour",
+      "id": "Tur Kintamani Sunrise"
+    },
+    "shortDescription": {
+      "en": "Experience an awe-inspiring golden sunrise overlooking Mount Batur volcano, caldera lake, and a sea of morning clouds.",
+      "id": "Saksikan keajaiban matahari terbit keemasan di Gunung Batur dengan panorama danau kaldera dan lautan awan pagi."
+    },
+    "content": {
+      "en": "<p>Set out at 02:00 AM for one of Bali's most unforgettable bucket-list experiences: watching the sun rise over Mount Batur in the cool highlands of Kintamani. Witness the sky transform into brilliant shades of gold and crimson above a floating sea of clouds with sweeping views across Lake Batur and Mount Agung.</p><h2>Bali's magical volcano sunrise</h2><p>Your private driver picks you up directly from your hotel in the early hours and ensures a smooth, comfortable ride up to Kintamani and safely back once you've soaked in the sunrise magic.</p><ul><li>Early 02:00 AM hotel pickup timed perfectly for Mount Batur sunrise</li><li>Private air-conditioned car, petrol, and experienced local driver</li><li>Upgrade available to Toyota Hiace for groups up to 10 guests</li></ul>",
+      "id": "<p>Berangkat dini hari pukul 02.00 WITA untuk merasakan salah satu pengalaman paling mengesankan di Bali: menyaksikan matahari terbit di Gunung Batur, dataran tinggi sejuk Kintamani. Nikmati langit pagi yang berubah keemasan di atas lautan awan dengan panorama megah Danau Batur dan Gunung Agung.</p><h2>Pesona magis sunrise gunung berapi Bali</h2><p>Supir privat kami menjemput langsung di hotel Anda pada dini hari dan mengantar Anda dengan nyaman menuju Kintamani hingga kembali ke penginapan dengan aman.</p><ul><li>Penjemputan dini hari pukul 02.00 tepat waktu untuk momen sunrise Gunung Batur</li><li>Termasuk mobil privat ber-AC, BBM, dan supir lokal berpengalaman</li><li>Tersedia pilihan upgrade Toyota Hiace untuk rombongan hingga 10 orang</li></ul>"
+    },
+    "itinerary": [
+      {
+        "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise_on_Mount_Batur.jpg?width=900",
+        "title": {
+          "en": "Mount Batur — Sunrise",
+          "id": "Gunung Batur — Sunrise"
+        },
+        "description": {
+          "en": "Watch the first golden rays break over Mount Agung and shimmer across the volcanic caldera and Lake Batur from Bali's coolest highland viewpoint.",
+          "id": "Menyaksikan cahaya fajar pertama menyinari siluet Gunung Agung dan memantul indah di kaldera vulkanik serta Danau Batur."
         }
       }
     ]

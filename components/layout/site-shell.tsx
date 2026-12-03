@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ArrowRight, ArrowUp, CarFront, ChevronDown, Compass, Heart, Menu, MessageCircle, Palmtree, X } from "lucide-react";
+import { ArrowRight, ArrowUp, CarFront, Compass, Heart, Menu, MessageCircle, Palmtree, X } from "lucide-react";
 
 function InstagramIcon({ size = 18 }: { size?: number }) {
   return (
@@ -43,20 +43,18 @@ function FacebookIcon({ size = 18 }: { size?: number }) {
 import AOS from "aos";
 import "aos/dist/aos.css";
 import site from "@/src/data/site.json";
-import categories from "@/src/data/tour-categories.json";
+import tours from "@/src/data/tours.json";
 import navData from "@/src/data/navigation.json";
 import pages from "@/src/data/pages.json";
 
 import { text, type Locale } from "@/lib/localization";
-import { categoryHref, whatsappHref } from "@/lib/site-utils";
+import { tourHref, whatsappHref } from "@/lib/site-utils";
 import { NavigationProgress } from "@/components/ui/navigation-progress";
 
 export type { Locale } from "@/lib/localization";
 
 export function SiteShell({ children, locale }: { children: React.ReactNode; locale: Locale }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [mobileTourOpen, setMobileTourOpen] = useState(true);
   const [scrolled, setScrolled] = useState(false);
   const [showTop, setShowTop] = useState(false);
   const pathname = usePathname();
@@ -66,13 +64,13 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
   const isHeroPage =
     pathname === "/" ||
     pathname === `/${locale}` ||
+    pathname === `/${locale}/tours` ||
+    pathname === `/${locale}/airport-transfer` ||
     pathname.includes("/about-us") ||
-    pathname.includes("/tour/") ||
-    (pathname.startsWith(`/${locale}/tours/`) && pathname.split("/").filter(Boolean).length > 2);
+    pathname.includes("/tour/");
 
-  // Close any open menus immediately whenever route/pathname changes
+  // Close mobile menu immediately whenever route/pathname changes
   useEffect(() => {
-    setDropdownOpen(false);
     setMenuOpen(false);
   }, [pathname]);
 
@@ -111,7 +109,7 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
   const base = `/${locale}`;
   // Navbar items (About Us is excluded from header navbar per user request)
   const labels = navData.items;
-  const paths = [base, `${base}/tours`, `${base}/car-rental`, `${base}/contact`];
+  const paths = labels.map((item) => (item.href === "/" ? base : `${base}${item.href}`));
 
   // Footer items (includes About Us for full site exploration)
   const footerLabels = navData.footerItems || navData.items;
@@ -132,7 +130,7 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
         } ${menuOpen ? "menu-is-open" : ""}`}
       >
         <div className="nav-inner">
-          <Link className="brand" href={base} onClick={() => { setDropdownOpen(false); setMenuOpen(false); }}>
+          <Link className="brand" href={base} onClick={() => setMenuOpen(false)}>
             <span className="brand-mark">
               <Palmtree size={29} />
             </span>
@@ -143,48 +141,11 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
           </Link>
 
           <nav className="desktop-nav" aria-label="Main navigation">
-            <Link href={paths[0]} onClick={() => setDropdownOpen(false)}>
-              {text(labels[0].label, locale)}
-            </Link>
-
-            {/* Tour Packages dropdown with instant-hide on click */}
-            <div
-              className={`nav-dropdown ${dropdownOpen ? "is-open" : ""}`}
-              onMouseEnter={() => setDropdownOpen(true)}
-              onMouseLeave={() => setDropdownOpen(false)}
-            >
-              <Link
-                href={paths[1]}
-                onClick={() => {
-                  setDropdownOpen(false);
-                  setMenuOpen(false);
-                }}
-              >
-                {text(labels[1].label, locale)} <ChevronDown size={13} />
-              </Link>
-              <div className="dropdown-panel">
-                {categories.map((c) => (
-                  <Link
-                    key={c.id}
-                    href={categoryHref(locale, c.slug)}
-                    onClick={() => {
-                      setDropdownOpen(false);
-                      setMenuOpen(false);
-                    }}
-                  >
-                    {text(c.title, locale)}
-                    <ArrowRight size={14} />
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-            {/* Car Pricelist & Contact */}
-            {labels.slice(2).map((item, i) => (
+            {labels.map((item, i) => (
               <Link
                 key={item.href}
-                href={paths[i + 2]}
-                onClick={() => setDropdownOpen(false)}
+                href={paths[i]}
+                onClick={() => setMenuOpen(false)}
               >
                 {text(item.label, locale)}
               </Link>
@@ -216,67 +177,15 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
 
         {menuOpen && (
           <nav className="mobile-nav" aria-label="Mobile navigation">
-            {labels.map((item, i) => {
-              const isTourPackages = item.href === "/tours";
-              if (isTourPackages) {
-                return (
-                  <div key={item.href} className="mobile-nav-group">
-                    <div className="mobile-nav-item-with-sub">
-                      <Link
-                        onClick={() => {
-                          setMenuOpen(false);
-                          setDropdownOpen(false);
-                        }}
-                        href={paths[i]}
-                      >
-                        {text(item.label, locale)}
-                      </Link>
-                      <button
-                        type="button"
-                        className={`mobile-sub-toggle ${mobileTourOpen ? "is-open" : ""}`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setMobileTourOpen(!mobileTourOpen);
-                        }}
-                        aria-label={mobileTourOpen ? "Collapse submenu" : "Expand submenu"}
-                      >
-                        <ChevronDown size={17} />
-                      </button>
-                    </div>
-                    {mobileTourOpen && (
-                      <div className="mobile-subnav">
-                        {categories.map((c) => (
-                          <Link
-                            key={c.id}
-                            onClick={() => {
-                              setMenuOpen(false);
-                              setDropdownOpen(false);
-                            }}
-                            href={categoryHref(locale, c.slug)}
-                          >
-                            <span>{text(c.title, locale)}</span>
-                            <ArrowRight size={13} />
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                );
-              }
-
-              return (
-                <Link
-                  key={item.href}
-                  onClick={() => {
-                    setMenuOpen(false);
-                    setDropdownOpen(false);
-                  }}
-                  href={paths[i]}
-                >
-                  {text(item.label, locale)}
-                </Link>
-              );
-            })}
+            {labels.map((item, i) => (
+              <Link
+                key={item.href}
+                onClick={() => setMenuOpen(false)}
+                href={paths[i]}
+              >
+                {text(item.label, locale)}
+              </Link>
+            ))}
             <div className="mobile-languages">
               <button onClick={() => switchLocale("en")}>English</button>
               <button onClick={() => switchLocale("id")}>Bahasa Indonesia</button>
@@ -311,9 +220,9 @@ export function SiteShell({ children, locale }: { children: React.ReactNode; loc
           </div>
           <div>
             <h3>{locale === "en" ? "Our tours" : "Tur kami"}</h3>
-            {categories.map((c) => (
-              <Link key={c.id} href={categoryHref(locale, c.slug)}>
-                {text(c.title, locale)}
+            {tours.map((t) => (
+              <Link key={t.id} href={tourHref(locale, t.slug)}>
+                {text(t.title, locale)}
               </Link>
             ))}
           </div>

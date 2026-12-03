@@ -3,94 +3,21 @@
 import { useState } from "react";
 import Link from "next/link";
 import sanitizeHtml from "sanitize-html";
-import { ArrowRight, ArrowUpRight, Check, MapPin, ZoomIn } from "lucide-react";
-import categories from "@/src/data/tour-categories.json";
+import { ArrowRight, ArrowUpRight, CarFront, Check, Clock3, Info, MapPin, Sunrise, Users, ZoomIn } from "lucide-react";
 import tours from "@/src/data/tours.json";
 import cars from "@/src/data/cars.json";
+import generalNotes from "@/src/data/general-notes.json";
 import pages from "@/src/data/pages.json";
 import site from "@/src/data/site.json";
 import { SectionTitle } from "@/components/layout/site-shell";
-import { categoryHref, money, tourHref, whatsappHref } from "@/lib/site-utils";
+import { money, tourHref, whatsappHref } from "@/lib/site-utils";
 import { text, type Locale } from "@/lib/localization";
 import { LazyImage } from "@/components/ui/lazy-image";
 import { ImageLightbox } from "@/components/ui/image-lightbox";
 
-export function CategoryPage({ locale, slug }: { locale: Locale; slug: string }) {
-  const category = categories.find((x) => x.slug === slug);
-  if (!category)
-    return (
-      <main className="not-found">
-        <span className="eyebrow">404</span>
-        <h1>{locale === "en" ? "That trail ends here." : "Jalur ini tidak ditemukan."}</h1>
-        <Link className="button button-orange" href={`/${locale}`}>
-          {locale === "en" ? "Back home" : "Kembali"}
-        </Link>
-      </main>
-    );
-
-  const list = tours.filter((t) => t.categoryId === category.id);
-  return (
-    <main className="inner-page">
-      <div
-        className="page-banner"
-        style={{
-          backgroundImage: `linear-gradient(90deg,rgba(5,42,61,.65),rgba(5,42,61,.12)),url('${category.thumbnail}')`,
-        }}
-      >
-        <div className="page-banner-copy">
-          <div className="breadcrumbs">
-            <Link href={`/${locale}`}>{locale === "en" ? "Home" : "Beranda"}</Link>
-            <span>/</span>
-            {text(category.title, locale)}
-          </div>
-          <span className="eyebrow">BALI ESCAPE · {locale === "en" ? "TOUR COLLECTION" : "KOLEKSI TUR"}</span>
-          <h1>{text(category.title, locale)}</h1>
-          <p>{text(category.description, locale)}</p>
-        </div>
-      </div>
-      <section className="section listing-section">
-        <SectionTitle
-          eyebrow={locale === "en" ? "FIND YOUR NEXT MOMENT" : "TEMUKAN MOMEN BERIKUTNYA"}
-          title={locale === "en" ? "Experiences to remember" : "Pengalaman tak terlupakan"}
-        />
-        <div className="tour-grid">
-          {list.map((t) => (
-            <Link className="tour-card" key={t.id} href={tourHref(locale, t.slug)}>
-              <div className="tour-card-img-wrap">
-                <LazyImage src={t.thumbnail} alt={text(t.title, locale)} />
-                {t.price && (
-                  <span className="tour-price-badge">
-                    {money(t.price)}
-                    <small>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</small>
-                  </span>
-                )}
-              </div>
-              <div className="tour-card-copy">
-                <span className="eyebrow">{text(category.title, locale)}</span>
-                <h3>{text(t.title, locale)}</h3>
-                <p>{text(t.shortDescription, locale)}</p>
-                <div className="tour-card-footer">
-                  <div className="tour-price-info">
-                    <small>{locale === "en" ? "Starts from" : "Mulai dari"}</small>
-                    <strong>{money(t.price)}</strong>
-                    <span>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</span>
-                  </div>
-                  <span className="text-link">
-                    {locale === "en" ? "Explore" : "Detail"}
-                    <ArrowRight size={15} />
-                  </span>
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-    </main>
-  );
-}
-
 export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
   const [lightboxImage, setLightboxImage] = useState<{ src: string; title?: string; description?: string } | null>(null);
+  const [selectedVehicle, setSelectedVehicle] = useState<"standard" | "hiace">("standard");
 
   const tour = tours.find((t) => t.slug === slug);
   if (!tour)
@@ -104,8 +31,21 @@ export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
       </main>
     );
 
-  const category = categories.find((c) => c.id === tour.categoryId)!;
-  const related = tours.filter((t) => t.categoryId === tour.categoryId && t.id !== tour.id).slice(0, 3);
+  const hasHiace = Boolean(tour.priceIncludeCar && tour.priceIncludeCar.hiace);
+  const activePrice =
+    selectedVehicle === "hiace" && tour.priceIncludeCar?.hiace
+      ? tour.priceIncludeCar.hiace
+      : tour.price;
+  const activeVehicleLabel =
+    selectedVehicle === "hiace" && hasHiace
+      ? locale === "en"
+        ? "Toyota Hiace (up to 10 guests)"
+        : "Toyota Hiace (hingga 10 orang)"
+      : locale === "en"
+      ? "Standard Car · Toyota Rush (up to 5 guests)"
+      : "Mobil Standar · Toyota Rush (hingga 5 orang)";
+
+  const related = tours.filter((t) => t.id !== tour.id).slice(0, 3);
   const safeHtml = sanitizeHtml(text(tour.content, locale), {
     allowedTags: sanitizeHtml.defaults.allowedTags.concat(["img"]),
     allowedAttributes: {
@@ -121,37 +61,55 @@ export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
       <div
         className="detail-banner"
         style={{
-          backgroundImage: `linear-gradient(0deg,rgba(4,35,49,.72),rgba(4,35,49,.02)),url('${tour.banner}')`,
+          backgroundImage: `linear-gradient(0deg,rgba(4,35,49,.78),rgba(4,35,49,.12)),url('${tour.banner}')`,
         }}
       >
         <div className="detail-title">
           <div className="breadcrumbs">
             <Link href={`/${locale}`}>{locale === "en" ? "Home" : "Beranda"}</Link>
             <span>/</span>
-            <Link href={categoryHref(locale, category.slug)}>{text(category.title, locale)}</Link>
+            <Link href={`/${locale}/tours`}>{locale === "en" ? "Tour Packages" : "Paket Tur"}</Link>
           </div>
-          <span className="eyebrow">{text(category.title, locale)} · BALI</span>
+          <span className="eyebrow">{locale === "en" ? "PRIVATE TOUR PACKAGE · BALI" : "PAKET TUR PRIVAT · BALI"}</span>
           <h1>{text(tour.title, locale)}</h1>
           <p>{text(tour.shortDescription, locale)}</p>
-          {tour.price && (
-            <div className="detail-price-pill">
-              <span className="detail-price-from">{locale === "en" ? "Price from" : "Harga mulai"}</span>
-              <strong className="detail-price-val">{money(tour.price)}</strong>
-              <span className="detail-price-unit">/{tour.priceUnit ? text(tour.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</span>
-            </div>
-          )}
+          <div className="detail-meta-pills">
+            {tour.price && (
+              <div className="detail-price-pill">
+                <span className="detail-price-from">{locale === "en" ? "Starts from" : "Mulai dari"}</span>
+                <strong className="detail-price-val">{money(tour.price)}</strong>
+                <span className="detail-price-unit">/{tour.priceUnit ? text(tour.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</span>
+              </div>
+            )}
+            {tour.duration && (
+              <div className="detail-duration-pill">
+                <Clock3 size={15} />
+                <span>{text(tour.duration, locale)}</span>
+              </div>
+            )}
+            {tour.startTime && (
+              <div className="detail-duration-pill detail-start-pill">
+                <Sunrise size={15} />
+                <span>
+                  {locale === "en" ? `Start ${tour.startTime} WITA` : `Berangkat ${tour.startTime} WITA`}
+                </span>
+              </div>
+            )}
+          </div>
         </div>
       </div>
+
       <article className="article-layout">
         <div>
           <div className="article-content" dangerouslySetInnerHTML={{ __html: safeHtml }} />
+
           {tour.itinerary && tour.itinerary.length > 0 && (
             <section className="tour-experience-section">
               <div className="experience-head">
                 <span className="eyebrow">
-                  {locale === "en" ? "WHAT'S INCLUDED & ITINERARY" : "RENCANA PERJALANAN & YANG DIDAPATKAN"}
+                  {locale === "en" ? "WHAT'S INCLUDED & ITINERARY" : "RENCANA PERJALANAN & DESTINASI"}
                 </span>
-                <h2>{locale === "en" ? "What you'll experience" : "Yang akan Anda dapatkan"}</h2>
+                <h2>{locale === "en" ? "Places you'll visit" : "Destinasi yang akan dikunjungi"}</h2>
               </div>
               <div className="experience-grid">
                 {tour.itinerary.map((item, i) => (
@@ -181,30 +139,113 @@ export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
               </div>
             </section>
           )}
+
+          {/* Static General Notes shown uniformly across every tour */}
+          <section className="general-notes-section">
+            <div className="general-notes-card">
+              <div className="general-notes-head">
+                <span className="general-notes-icon">
+                  <Info size={18} />
+                </span>
+                <div>
+                  <span className="eyebrow">{text(generalNotes.subtitle, locale)}</span>
+                  <h2>{text(generalNotes.title, locale)}</h2>
+                </div>
+              </div>
+              <ul className="general-notes-list">
+                {generalNotes.items.map((note, idx) => (
+                  <li key={idx}>
+                    <Check size={15} />
+                    <span>{text(note, locale)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
         </div>
+
         <aside className="booking-card">
           {tour.price && (
             <div className="booking-price-header">
-              <span className="eyebrow">{locale === "en" ? "TOUR PRICING" : "HARGA PAKET TUR"}</span>
+              <span className="eyebrow">{locale === "en" ? "PRIVATE TOUR PRICING" : "HARGA PAKET TUR PRIVAT"}</span>
               <div className="booking-main-price">
-                <strong>{money(tour.price)}</strong>
-                <span>/{tour.priceUnit ? text(tour.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</span>
+                <strong>{money(activePrice)}</strong>
+                <span>/{tour.priceUnit ? text(tour.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</span>
               </div>
               <span className="booking-price-sub">
-                {locale === "en" ? "✓ All inclusive · Professional Guide" : "✓ All inclusive · Pemandu Ahli"}
+                {locale === "en" ? "✓ Incl. Car, Petrol & Local Driver" : "✓ Termasuk Mobil, BBM & Supir Lokal"}
               </span>
+
+              <div className="booking-meta-chips">
+                {tour.duration && (
+                  <div className="booking-duration">
+                    <Clock3 size={14} />
+                    <span>
+                      {locale === "en" ? "Duration:" : "Durasi:"} <strong>{text(tour.duration, locale)}</strong>
+                    </span>
+                  </div>
+                )}
+                {tour.startTime && (
+                  <div className="booking-duration booking-start-chip">
+                    <Sunrise size={14} />
+                    <span>
+                      {locale === "en" ? "Start Time:" : "Jam Jemput:"} <strong>{tour.startTime} WITA</strong>
+                    </span>
+                  </div>
+                )}
+              </div>
+
+              {/* Interactive Vehicle Price Selector (Standard vs Hiace) */}
+              {hasHiace && (
+                <div className="booking-car-selector">
+                  <span className="booking-selector-label">
+                    {locale === "en" ? "Choose Your Vehicle" : "Pilih Kendaraan"}
+                  </span>
+                  <button
+                    type="button"
+                    className={`booking-car-option ${selectedVehicle === "standard" ? "is-active" : ""}`}
+                    onClick={() => setSelectedVehicle("standard")}
+                  >
+                    <div className="car-option-left">
+                      <CarFront size={16} />
+                      <div>
+                        <strong>{locale === "en" ? "Standard Car (Rush)" : "Mobil Standar (Rush)"}</strong>
+                        <small>{locale === "en" ? "Up to 5 guests" : "Maks. 5 penumpang"}</small>
+                      </div>
+                    </div>
+                    <span className="car-option-price">{money(tour.price)}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`booking-car-option ${selectedVehicle === "hiace" ? "is-active" : ""}`}
+                    onClick={() => setSelectedVehicle("hiace")}
+                  >
+                    <div className="car-option-left">
+                      <Users size={16} />
+                      <div>
+                        <strong>Toyota Hiace</strong>
+                        <small>{locale === "en" ? "Up to 10 guests · Special Rate" : "Maks. 10 penumpang · Harga Khusus"}</small>
+                      </div>
+                    </div>
+                    <span className="car-option-price">{money(tour.priceIncludeCar!.hiace)}</span>
+                  </button>
+                </div>
+              )}
+
               <div className="booking-divider" />
             </div>
           )}
+
           <span className="eyebrow">BALI ESCAPE</span>
           <h3>{locale === "en" ? "Make this your Bali story" : "Jadikan ini kisah Bali Anda"}</h3>
-          <p>{locale === "en" ? "Let’s find the right day for your island adventure." : "Mari tentukan hari yang tepat untuk petualangan Anda."}</p>
+          <p>{locale === "en" ? "Entrance tickets are excluded. Chat with our team to customize pickup times or stops." : "Harga belum termasuk tiket masuk wisata. Hubungi kami untuk atur jam jemput atau rute khusus."}</p>
           <a
             className="button button-orange full-button"
             href={whatsappHref(
               locale === "en"
-                ? `Hello, I’m interested in booking ${text(tour.title, locale)}${tour.price ? ` (${money(tour.price)}/${tour.priceUnit ? text(tour.priceUnit, locale) : "person"})` : ""}. Could you provide more details?`
-                : `Halo, saya tertarik memesan ${text(tour.title, locale)}${tour.price ? ` (${money(tour.price)}/${tour.priceUnit ? text(tour.priceUnit, locale) : "orang"})` : ""}. Bisa berikan detailnya?`
+                ? `Hello, I’m interested in booking ${text(tour.title, locale)} with ${activeVehicleLabel} (${money(activePrice)}/car). Could you share availability?`
+                : `Halo, saya tertarik memesan ${text(tour.title, locale)} dengan ${activeVehicleLabel} (${money(activePrice)}/mobil). Apakah tersedia?`
             )}
           >
             {locale === "en" ? "Book this tour" : "Pesan tur ini"}
@@ -215,6 +256,7 @@ export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
           </small>
         </aside>
       </article>
+
       {related.length > 0 && (
         <section className="section related-section">
           <SectionTitle
@@ -229,18 +271,35 @@ export function TourPage({ locale, slug }: { locale: Locale; slug: string }) {
                   {t.price && (
                     <span className="tour-price-badge">
                       {money(t.price)}
-                      <small>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</small>
+                      <small>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</small>
                     </span>
                   )}
                 </div>
                 <div className="tour-card-copy">
+                  <div className="tour-card-meta">
+                    <span className="eyebrow">{locale === "en" ? "BALI TOUR" : "TUR BALI"}</span>
+                    <div className="tour-badges-row">
+                      {t.duration && (
+                        <span className="tour-duration">
+                          <Clock3 size={12} />
+                          {text(t.duration, locale)}
+                        </span>
+                      )}
+                      {t.startTime && (
+                        <span className="tour-start-time">
+                          <Sunrise size={12} />
+                          {t.startTime}
+                        </span>
+                      )}
+                    </div>
+                  </div>
                   <h3>{text(t.title, locale)}</h3>
                   <p>{text(t.shortDescription, locale)}</p>
                   <div className="tour-card-footer">
                     <div className="tour-price-info">
                       <small>{locale === "en" ? "Starts from" : "Mulai dari"}</small>
                       <strong>{money(t.price)}</strong>
-                      <span>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "person" : "orang")}</span>
+                      <span>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</span>
                     </div>
                     <span className="text-link">
                       {locale === "en" ? "Discover" : "Jelajahi"}
@@ -279,11 +338,20 @@ export function CarRentalPage({ locale }: { locale: Locale }) {
         </p>
       </div>
       <section className="section listing-section">
-        <div className="car-grid">
+        <div className="car-grid car-grid-2">
           {cars.map((car) => (
             <article className="car-card rental-card" key={car.id}>
               <div className="car-image">
                 <LazyImage src={car.image} alt={text(car.title, locale)} />
+                <span className="car-tag">
+                  <Clock3 size={12} />
+                  {locale === "en" ? "INCL. DRIVER & FUEL" : "TERMASUK DRIVER & BBM"}
+                </span>
+                {car.type && (
+                  <span className="car-type-badge">
+                    {text(car.type, locale)} · {car.capacity} {locale === "en" ? "pax" : "org"}
+                  </span>
+                )}
               </div>
               <div className="car-info">
                 <h2>{text(car.title, locale)}</h2>
@@ -302,8 +370,8 @@ export function CarRentalPage({ locale }: { locale: Locale }) {
                   <a
                     href={whatsappHref(
                       locale === "en"
-                        ? `Hello, I’d like to book ${text(car.title, locale)} with driver.`
-                        : `Halo, saya ingin memesan sewa ${text(car.title, locale)} termasuk supir.`
+                        ? `Hello, I’d like to book ${text(car.title, locale)} (${money(car.price)}/day) with driver.`
+                        : `Halo, saya ingin memesan sewa ${text(car.title, locale)} (${money(car.price)}/hari) termasuk supir.`
                     )}
                     aria-label={`Book ${text(car.title, locale)}`}
                   >
@@ -336,7 +404,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       <section className="story-section section">
         <div className="story-image">
           <LazyImage
-            src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1100&q=85"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg?width=1100"
             alt="Bali coastline"
           />
         </div>

@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import categories from "@/src/data/tour-categories.json";
 import tours from "@/src/data/tours.json";
 import site from "@/src/data/site.json";
 
@@ -43,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
-  // Tour Directory (/en/tours, /id/tours)
+  // Tour Packages Directory (/en/tours, /id/tours)
   locales.forEach((locale) => {
     entries.push({
       url: `${base}/${locale}/tours`,
@@ -57,25 +56,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
           "x-default": `${base}/en/tours`,
         },
       },
-    });
-  });
-
-  // Tour Categories (/en/tours/[slug], /id/tours/[slug])
-  categories.forEach((cat) => {
-    locales.forEach((locale) => {
-      entries.push({
-        url: `${base}/${locale}/tours/${cat.slug}`,
-        lastModified: now,
-        changeFrequency: "weekly",
-        priority: 0.9,
-        alternates: {
-          languages: {
-            en: `${base}/en/tours/${cat.slug}`,
-            id: `${base}/id/tours/${cat.slug}`,
-            "x-default": `${base}/en/tours/${cat.slug}`,
-          },
-        },
-      });
     });
   });
 
@@ -95,6 +75,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
           },
         },
       });
+    });
+  });
+
+  // Airport Transfer (/en/airport-transfer, /id/airport-transfer)
+  locales.forEach((locale) => {
+    entries.push({
+      url: `${base}/${locale}/airport-transfer`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.85,
+      alternates: {
+        languages: {
+          en: `${base}/en/airport-transfer`,
+          id: `${base}/id/airport-transfer`,
+          "x-default": `${base}/en/airport-transfer`,
+        },
+      },
     });
   });
 

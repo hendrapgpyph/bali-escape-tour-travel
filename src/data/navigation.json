@@ -16,6 +16,13 @@
     },
     {
       "label": {
+        "en": "Airport Transfer",
+        "id": "Airport Transfer"
+      },
+      "href": "/airport-transfer"
+    },
+    {
+      "label": {
         "en": "Car Pricelist",
         "id": "Pricelist Mobil"
       },
@@ -43,6 +50,13 @@
         "id": "Paket Tur"
       },
       "href": "/tours"
+    },
+    {
+      "label": {
+        "en": "Airport Transfer",
+        "id": "Airport Transfer"
+      },
+      "href": "/airport-transfer"
     },
     {
       "label": {

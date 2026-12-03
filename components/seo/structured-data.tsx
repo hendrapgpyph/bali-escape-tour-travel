@@ -38,7 +38,7 @@ export function TravelAgencySchema({ locale }: { locale: Locale }) {
       latitude: -8.621668,
       longitude: 115.2211669,
     },
-    priceRange: "IDR 350.000 - IDR 2.850.000",
+    priceRange: "IDR 300.000 - IDR 1.550.000",
     sameAs: [site.social.instagram, site.social.facebook].filter(Boolean),
     areaServed: {
       "@type": "AdministrativeArea",

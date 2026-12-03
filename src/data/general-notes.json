@@ -1,0 +1,32 @@
+{
+  "title": {
+    "en": "General Notes & Pricing Policy",
+    "id": "Catatan Umum & Ketentuan Harga"
+  },
+  "subtitle": {
+    "en": "GOOD TO KNOW BEFORE YOU GO",
+    "id": "INFORMASI PENTING SEBELUM BERANGKAT"
+  },
+  "items": [
+    {
+      "en": "Tour prices include petrol, private air-conditioned car, and an experienced local driver.",
+      "id": "Harga paket tur sudah termasuk BBM, mobil privat ber-AC, dan supir lokal berpengalaman."
+    },
+    {
+      "en": "Entrance tickets, meals, and optional activities (such as diving, snorkeling, or dolphin boat fees) are not included in tour prices.",
+      "id": "Tiket masuk objek wisata, makan, dan aktivitas tambahan (seperti diving, snorkeling, atau perahu dolphin) tidak termasuk dalam harga tur."
+    },
+    {
+      "en": "Special group vehicle pricing is available when upgrading to a Toyota Hiace (up to 10 passengers).",
+      "id": "Tersedia tarif paket khusus untuk rombongan dengan upgrade kendaraan ke Toyota Hiace (hingga 10 penumpang)."
+    },
+    {
+      "en": "Airport transfer prices are listed separately according to destination zone.",
+      "id": "Harga layanan antar-jemput bandara (Airport Transfer) tercantum terpisah sesuai area destinasi."
+    },
+    {
+      "en": "Standalone daily car rental prices are listed separately on our Car Pricelist page.",
+      "id": "Tarif sewa mobil harian di luar paket tur tercantum terpisah pada halaman Pricelist Mobil."
+    }
+  ]
+}

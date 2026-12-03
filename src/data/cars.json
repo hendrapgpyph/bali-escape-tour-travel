@@ -1,15 +1,20 @@
 [
   {
-    "id": "avanza",
-    "slug": "toyota-avanza",
-    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1000&q=85",
+    "id": "toyota-rush",
+    "slug": "toyota-rush",
+    "type": {
+      "en": "SUV",
+      "id": "SUV"
+    },
+    "capacity": 5,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Toyota_Rush_GR_Sport_(Indonesia)_front_view.jpg?width=1000",
     "title": {
-      "en": "Toyota Avanza",
-      "id": "Toyota Avanza"
+      "en": "Toyota Rush",
+      "id": "Toyota Rush"
     },
     "description": {
-      "en": "Clean and agile MPV, perfect for couples and small families exploring Bali.",
-      "id": "MPV bersih dan lincah, sangat cocok untuk keluarga kecil menjelajahi Bali."
+      "en": "Modern and agile 5-seater SUV, ideal for couples and small families exploring Bali in comfort.",
+      "id": "SUV 5 penumpang yang modern dan tangguh, ideal untuk pasangan dan keluarga kecil menjelajahi Bali."
     },
     "features": [
       {
@@ -21,61 +26,33 @@
         "id": "Termasuk BBM"
       },
       {
-        "en": "Clean AC vehicle",
-        "id": "Mobil bersih ber-AC"
+        "en": "Clean AC cabin",
+        "id": "Kabin bersih ber-AC dingin"
       },
       {
         "en": "Up to 5 guests",
         "id": "Kapasitas hingga 5 orang"
       }
     ],
-    "price": 550000,
-    "currency": "IDR"
-  },
-  {
-    "id": "zenix",
-    "slug": "toyota-innova-zenix",
-    "image": "https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=1000&q=85",
-    "title": {
-      "en": "Toyota Innova Zenix",
-      "id": "Toyota Innova Zenix"
-    },
-    "description": {
-      "en": "Premium comfort and smooth suspension with extra luggage room.",
-      "id": "Kenyamanan premium dengan suspensi empuk dan bagasi luas."
-    },
-    "features": [
-      {
-        "en": "Private driver included",
-        "id": "Termasuk supir privat"
-      },
-      {
-        "en": "Fuel & petrol included",
-        "id": "Termasuk BBM"
-      },
-      {
-        "en": "Cool dual AC",
-        "id": "AC sejuk & kabin senyap"
-      },
-      {
-        "en": "Up to 7 guests",
-        "id": "Kapasitas hingga 7 orang"
-      }
-    ],
-    "price": 750000,
+    "price": 700000,
     "currency": "IDR"
   },
   {
     "id": "hiace",
     "slug": "toyota-hiace",
-    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1000&q=85",
+    "type": {
+      "en": "Mini Bus",
+      "id": "Mini Bus"
+    },
+    "capacity": 10,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_Toyota_HiAce_(front),_Batu_City.jpg?width=1000",
     "title": {
-      "en": "Toyota Hiace Commuter",
-      "id": "Toyota Hiace Commuter"
+      "en": "Toyota Hiace",
+      "id": "Toyota Hiace"
     },
     "description": {
-      "en": "Spacious minibus for group tours, weddings, and family holiday travels.",
-      "id": "Minibus lega untuk rombongan keluarga, teman, atau acara khusus di Bali."
+      "en": "Spacious 10-seater tourist minibus with high roof and extra luggage room for group holidays.",
+      "id": "Minibus wisata 10 penumpang yang lega dengan atap tinggi dan bagasi luas untuk perjalanan rombongan."
     },
     "features": [
       {
@@ -87,15 +64,15 @@
         "id": "Termasuk BBM"
       },
       {
-        "en": "High-roof AC comfort",
-        "id": "AC dingin & atap tinggi"
+        "en": "High-roof dual AC",
+        "id": "AC dingin & kabin lega"
       },
       {
-        "en": "Up to 14 guests",
-        "id": "Kapasitas hingga 14 orang"
+        "en": "Up to 10 guests",
+        "id": "Kapasitas hingga 10 orang"
       }
     ],
-    "price": 1100000,
+    "price": 950000,
     "currency": "IDR"
   }
 ]

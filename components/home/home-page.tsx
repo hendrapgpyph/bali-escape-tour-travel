@@ -1,16 +1,20 @@
 import Link from "next/link";
-import { ArrowRight, Check, ChevronDown, Clock3, Compass, HeartHandshake, MoveUpRight, Palmtree, ShieldCheck, Sparkles, Star } from "lucide-react";
-import categories from "@/src/data/tour-categories.json";
+import { ArrowRight, CarFront, Check, ChevronDown, Clock3, Compass, HeartHandshake, MoveUpRight, Palmtree, Plane, ShieldCheck, Sparkles, Star, Sunrise } from "lucide-react";
+import tours from "@/src/data/tours.json";
 import cars from "@/src/data/cars.json";
+import airportTransfers from "@/src/data/airport-transfers.json";
 import pages from "@/src/data/pages.json";
 import site from "@/src/data/site.json";
 import { ReasonIcon, SectionTitle } from "@/components/layout/site-shell";
-import { categoryHref, money, whatsappHref } from "@/lib/site-utils";
+import { money, tourHref, whatsappHref } from "@/lib/site-utils";
 import { text, type Locale } from "@/lib/localization";
 import { LazyImage } from "@/components/ui/lazy-image";
 
 export default function HomePage({ locale }: { locale: Locale }) {
   const copy = pages.home;
+  const popularList = tours.filter((t) => t.is_populer);
+  const featuredTours = (popularList.length > 0 ? popularList : tours).slice(0, 3);
+  const minTransferPrice = Math.min(...airportTransfers.map((a) => a.price));
 
   const trustHighlights = [
     {
@@ -108,41 +112,76 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </div>
       </div>
 
-      {/* Popular Tours Section with Modern Floating Overlap Grid */}
+      {/* Popular Tours Section (Top 3 is_populer Tours) */}
       <section className="section categories-section categories-overlap" id="tours">
         <div className="section-head">
           <SectionTitle
             eyebrow={locale === "en" ? "FIND YOUR KIND OF BALI" : "TEMUKAN BALI VERSI ANDA"}
             title={text(copy.popular, locale)}
           />
-          <Link className="text-link" href={categoryHref(locale, categories[0].slug)}>
+          <Link className="text-link" href={`/${locale}/tours`}>
             {text(copy.viewAll, locale)}
             <ArrowRight size={15} />
           </Link>
         </div>
-        <div className="category-grid">
-          {categories.map((c, i) => (
+        <div className="tour-grid">
+          {featuredTours.map((t, i) => (
             <Link
-              className="category-card"
+              className="tour-card"
               data-aos="fade-up"
               data-aos-delay={i * 100}
               suppressHydrationWarning
-              href={categoryHref(locale, c.slug)}
-              key={c.id}
+              href={tourHref(locale, t.slug)}
+              key={t.id}
             >
-              <div className="category-image">
-                <LazyImage src={c.thumbnail} alt={text(c.title, locale)} />
-                <span className="image-number">0{i + 1}</span>
+              <div className="tour-card-img-wrap">
+                <LazyImage src={t.thumbnail} alt={text(t.title, locale)} />
+                {t.price && (
+                  <span className="tour-price-badge">
+                    {money(t.price)}
+                    <small>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</small>
+                  </span>
+                )}
               </div>
-              <div className="category-info">
-                <div>
-                  <span className="card-overline">{locale === "en" ? "CURATED EXPERIENCES" : "PENGALAMAN PILIHAN"}</span>
-                  <h3>{text(c.title, locale)}</h3>
-                  <p>{text(c.description, locale)}</p>
+              <div className="tour-card-copy">
+                <div className="tour-card-meta">
+                  <span className="eyebrow">{locale === "en" ? "POPULAR TOUR" : "TUR POPULER"}</span>
+                  <div className="tour-badges-row">
+                    {t.duration && (
+                      <span className="tour-duration">
+                        <Clock3 size={12} />
+                        {text(t.duration, locale)}
+                      </span>
+                    )}
+                    {t.startTime && (
+                      <span className="tour-start-time">
+                        <Sunrise size={12} />
+                        {t.startTime}
+                      </span>
+                    )}
+                  </div>
                 </div>
-                <span className="circle-arrow">
-                  <ArrowRight size={17} />
-                </span>
+                <h3>{text(t.title, locale)}</h3>
+                <p>{text(t.shortDescription, locale)}</p>
+                {t.priceIncludeCar?.hiace && (
+                  <div className="tour-hiace-note">
+                    <CarFront size={13} />
+                    <span>
+                      {locale === "en" ? "Hiace (10 pax):" : "Opsi Hiace (10 org):"} <strong>{money(t.priceIncludeCar.hiace)}</strong>
+                    </span>
+                  </div>
+                )}
+                <div className="tour-card-footer">
+                  <div className="tour-price-info">
+                    <small>{locale === "en" ? "Starts from" : "Mulai dari"}</small>
+                    <strong>{money(t.price)}</strong>
+                    <span>/{t.priceUnit ? text(t.priceUnit, locale) : (locale === "en" ? "car" : "mobil")}</span>
+                  </div>
+                  <span className="text-link">
+                    {locale === "en" ? "Explore" : "Detail"}
+                    <ArrowRight size={15} />
+                  </span>
+                </div>
               </div>
             </Link>
           ))}
@@ -165,29 +204,35 @@ export default function HomePage({ locale }: { locale: Locale }) {
               <small>{locale === "en" ? "Happy Guests" : "Wisatawan Puas"}</small>
             </div>
             <div className="why-metric-item">
-              <strong>4.9★</strong>
-              <small>{locale === "en" ? "Guest Rating" : "Rating Ulasan"}</small>
+              <strong>100%</strong>
+              <small>{locale === "en" ? "Local Experts" : "Pemandu Lokal"}</small>
             </div>
             <div className="why-metric-item">
-              <strong>100%</strong>
-              <small>{locale === "en" ? "Private Tours" : "Tur Privat"}</small>
+              <strong>4.9★</strong>
+              <small>{locale === "en" ? "Guest Rating" : "Rating Bintang"}</small>
             </div>
           </div>
         </div>
         <div className="reason-grid">
           {copy.reasons.map((r, i) => (
-            <article className="reason-card" data-aos="fade-up" data-aos-delay={i * 70} suppressHydrationWarning key={r.icon}>
+            <div
+              className="reason-card"
+              data-aos="fade-up"
+              data-aos-delay={i * 75}
+              suppressHydrationWarning
+              key={r.title.en}
+            >
               <span className="reason-icon">
                 <ReasonIcon name={r.icon} />
               </span>
               <h3>{text(r.title, locale)}</h3>
               <p>{text(r.text, locale)}</p>
-            </article>
+            </div>
           ))}
         </div>
       </section>
 
-      {/* Car Rental / Pricelist Section */}
+      {/* Car Rental / Pricelist Section (2 Vehicles) */}
       <section className="section cars-section">
         <div className="section-head">
           <SectionTitle
@@ -199,7 +244,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
             <ArrowRight size={15} />
           </Link>
         </div>
-        <div className="car-grid">
+        <div className="car-grid car-grid-2">
           {cars.map((car, i) => (
             <article className="car-card" data-aos="fade-up" data-aos-delay={i * 100} suppressHydrationWarning key={car.id}>
               <div className="car-image">
@@ -208,6 +253,11 @@ export default function HomePage({ locale }: { locale: Locale }) {
                   <Clock3 size={12} />
                   {locale === "en" ? "INCL. DRIVER & FUEL" : "TERMASUK DRIVER & BBM"}
                 </span>
+                {car.type && (
+                  <span className="car-type-badge">
+                    {text(car.type, locale)} · {car.capacity} {locale === "en" ? "pax" : "org"}
+                  </span>
+                )}
               </div>
               <div className="car-info">
                 <h3>{text(car.title, locale)}</h3>
@@ -226,8 +276,8 @@ export default function HomePage({ locale }: { locale: Locale }) {
                   <a
                     href={whatsappHref(
                       locale === "en"
-                        ? `Hello, I’m interested in renting the ${text(car.title, locale)} with private driver.`
-                        : `Halo, saya tertarik dengan ${text(car.title, locale)} lengkap dengan supir.`
+                        ? `Hello, I’m interested in renting the ${text(car.title, locale)} (${money(car.price)}/day) with private driver.`
+                        : `Halo, saya tertarik sewa ${text(car.title, locale)} (${money(car.price)}/hari) lengkap dengan supir.`
                     )}
                     aria-label={`Book ${text(car.title, locale)}`}
                   >
@@ -240,22 +290,73 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      {/* Airport Transfer Promo Section */}
+      <section className="section airport-promo-section" data-aos="fade-up" suppressHydrationWarning>
+        <div className="airport-promo-card">
+          <div className="airport-promo-copy">
+            <span className="airport-promo-eyebrow">
+              <Plane size={14} />
+              {text(copy.airportTransfer.eyebrow, locale)}
+            </span>
+            <h2>{text(copy.airportTransfer.title, locale)}</h2>
+            <p>{text(copy.airportTransfer.description, locale)}</p>
+            <div className="airport-promo-price-row">
+              <div className="airport-promo-price">
+                <small>{locale === "en" ? "Starts from" : "Mulai dari"}</small>
+                <strong>{money(minTransferPrice)}</strong>
+                <span>/{locale === "en" ? "car · all-in" : "mobil · terima beres"}</span>
+              </div>
+              <Link className="button button-orange" href={`/${locale}/airport-transfer`}>
+                {text(copy.airportTransfer.cta, locale)}
+                <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
+
+          <div className="airport-promo-routes">
+            <div className="airport-routes-header">
+              <span>{locale === "en" ? "POPULAR ZONES FROM DPS AIRPORT" : "RUTE POPULER DARI BANDARA DPS"}</span>
+            </div>
+            <ul>
+              {airportTransfers.map((item) => (
+                <li key={item.id}>
+                  <span className="route-dest">{item.destination}</span>
+                  <span className="route-dots" />
+                  <strong className="route-price">{money(item.price)}</strong>
+                </li>
+              ))}
+            </ul>
+            <div className="airport-routes-note">
+              <Check size={14} />
+              <span>
+                {locale === "en"
+                  ? "Private AC car, driver, fuel & airport parking included"
+                  : "Termasuk mobil privat ber-AC, supir, BBM & parkir bandara"}
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Call to Action Section */}
       <section
         className="cta-section"
         style={{
-          backgroundImage: `linear-gradient(90deg, rgba(4, 43, 61, 0.76), rgba(4, 43, 61, 0.2)), url('${site.ctaImage}')`,
+          backgroundImage: `linear-gradient(90deg, rgba(6, 45, 62, 0.72), rgba(6, 45, 62, 0.25)), url('${site.ctaImage}')`,
         }}
       >
         <div className="cta-content" data-aos="fade-up" suppressHydrationWarning>
-          <span className="eyebrow">BALI IS CALLING</span>
+          <span className="eyebrow">
+            <Compass size={13} />
+            {locale === "en" ? "TAILORED TO YOUR PACE" : "SESUAI RITME ANDA"}
+          </span>
           <h2>{text(copy.cta, locale)}</h2>
           <p>{text(copy.ctaText, locale)}</p>
           <a
             className="button button-orange"
-            href={whatsappHref(locale === "en" ? "Hello! Let’s plan my Bali adventure." : "Halo! Mari rencanakan petualangan Bali saya.")}
+            href={whatsappHref(locale === "en" ? "Hello! I’d like to plan a Bali adventure." : "Halo! Saya ingin merencanakan petualangan Bali.")}
           >
-            {locale === "en" ? "Let’s talk on WhatsApp" : "Hubungi via WhatsApp"}
+            {locale === "en" ? "Book Your Adventure" : "Pesan Petualangan Anda"}
             <ArrowRight size={16} />
           </a>
         </div>
